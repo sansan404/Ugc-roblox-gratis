@@ -33,7 +33,7 @@ const CONFIG = {
 
 const TELEGRAM_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "";
 const TELEGRAM_CHAT = process.env.TELEGRAM_CHAT_ID || "";
-const DISCORD_WEBHOOK = process.env.DISCORD_WEBHOOK_URL || "";
+const DISCORD_WEBHOOKS = (process.env.DISCORD_WEBHOOK_URL || "").split(/[\s,]+/).filter(Boolean);
 const SITE_URL = process.env.SITE_URL || "";
 const MOCK = process.env.MOCK_DIR || ""; // untuk uji coba tanpa internet
 
@@ -399,7 +399,7 @@ async function sendTelegram(it) {
 }
 
 async function sendDiscord(it) {
-  if (!DISCORD_WEBHOOK) return;
+  if (!DISCORD_WEBHOOKS.length) return;
   const plain = captionText(it).replace(/<\/?b>/g, "**").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
   const links = buttons(it).map((b) => `[${b.text}](${b.url})`).join("  •  ");
   const body = {
@@ -415,11 +415,13 @@ async function sendDiscord(it) {
     }],
   };
   log("Kirim ke Discord:", it.name);
-  const res = await fetch(DISCORD_WEBHOOK, {
-    method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
-  }).catch((e) => ({ ok: false, statusText: e.message }));
-  if (!res.ok) log("Discord gagal:", res.status || "", res.statusText || "");
-  else log("Discord OK");
+  for (const [i, hook] of DISCORD_WEBHOOKS.entries()) {
+    const res = await fetch(hook, {
+      method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
+    }).catch((e) => ({ ok: false, statusText: e.message }));
+    if (!res.ok) log(`Discord #${i + 1} gagal:`, res.status || "", res.statusText || "");
+    else log(`Discord #${i + 1} OK`);
+  }
 }
 
 // ---------- Main ----------
