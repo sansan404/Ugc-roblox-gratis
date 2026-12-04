@@ -1,6 +1,206 @@
 {
- "updatedAt": "2026-12-04T17:45:28.570Z",
+ "updatedAt": "2026-12-04T18:45:56.559Z",
  "items": [
+  {
+   "key": "asset:83490451454470",
+   "id": 83490451454470,
+   "type": "asset",
+   "name": "lexi :3",
+   "creator": "7liesz",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 0,
+   "collectibleItemId": "e9262e00-1011-4bd4-99fe-a12742695b12",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": 1,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "pawfie for cutest ugcs",
+   "image": "https://tr.rbxcdn.com/180DAY-363a21a15e70ffd2f695617b8b02c4df/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-04T17:43:36.416Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
+   "url": "https://www.roblox.com/catalog/83490451454470",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
+  {
+   "key": "asset:128053930244747",
+   "id": 128053930244747,
+   "type": "asset",
+   "name": "may necklace",
+   "creator": "fabu1osasholder",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 0,
+   "collectibleItemId": "4f3b0268-3b2e-4440-8717-f7d36e4ab341",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": null,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "bunnies",
+   "image": "https://tr.rbxcdn.com/180DAY-1b84278bf42f75722c7ac748244153fe/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-04T17:32:45.571Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
+   "url": "https://www.roblox.com/catalog/128053930244747",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
+  {
+   "key": "asset:102680506318741",
+   "id": 102680506318741,
+   "type": "asset",
+   "name": "Frostbite Christmas Tail",
+   "creator": "Forest Lights",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 5,
+   "remaining": 4,
+   "collectibleItemId": "01111bce-5e99-4f38-b032-41a98ca0bf33",
+   "universeIds": [
+    10764575005
+   ],
+   "perUser": 1,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 10764575005,
+     "name": "RHYVORA [ BETA ]",
+     "placeId": 124668958925848,
+     "playing": 0
+    }
+   ],
+   "description": "Frostbite Christmas Tail",
+   "image": "https://tr.rbxcdn.com/180DAY-b48ed2aba677a403e88c177bd8e91264/420/420/WaistAccessory/Png/noFilter",
+   "createdAt": "2026-12-04T16:59:19.015Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": true,
+   "url": "https://www.roblox.com/catalog/102680506318741",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "?",
+   "claimWhy": "Belum jelas cara dapatnya"
+  },
+  {
+   "key": "asset:101997726466336",
+   "id": 101997726466336,
+   "type": "asset",
+   "name": "aa",
+   "creator": "w3ary",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 1,
+   "collectibleItemId": "43936d79-5360-4734-a888-c792c0411c63",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": null,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "/w3ary",
+   "image": "https://tr.rbxcdn.com/180DAY-37a1094e91df3af6ff3d26438d350f7a/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-04T16:58:56.009Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": true,
+   "url": "https://www.roblox.com/catalog/101997726466336",
+   "sold": 0,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
+  {
+   "key": "asset:80780568014330",
+   "id": 80780568014330,
+   "type": "asset",
+   "name": "valerio",
+   "creator": "w3ary",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 0,
+   "collectibleItemId": "cbe77fe0-b778-4767-838f-69f16c502a0c",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": null,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "/w3ary",
+   "image": "https://tr.rbxcdn.com/180DAY-7e69530ba6f72717fd01d4bf2930b1ff/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-04T16:54:40.181Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
+   "url": "https://www.roblox.com/catalog/80780568014330",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
   {
    "key": "asset:135087250386352",
    "id": 135087250386352,
@@ -31,7 +231,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-22dec7e281a988222827bf4115e78b2c/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T16:25:11.808Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/135087250386352",
    "sold": 0,
@@ -71,7 +271,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-7ad7f8a0985382ff46b491682b8d589a/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T16:24:36.376Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108180045440320",
    "sold": 1,
@@ -111,7 +311,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-5a8d3768f27e665675cb4a12e33793ab/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-04T16:13:59.152Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/92912972824676",
    "sold": 0,
@@ -151,7 +351,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c8dd2ced0a66b70f909a6dc00a17ec72/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T16:11:13.488Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/81703272037585",
    "sold": 0,
@@ -191,7 +391,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-1911ab13b928009e7d9dafce6d9a5f9b/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T15:59:05.506Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108040569372084",
    "sold": 0,
@@ -231,7 +431,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e154907bf265b4ae681061ee5c5b37c9/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T15:53:23.301Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/116294829116189",
    "sold": 0,
@@ -271,7 +471,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e057ab06429cccf370ccd7c1db7cf506/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T15:17:00.734Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/89626295772579",
    "sold": 1,
@@ -291,7 +491,7 @@
    "limited": true,
    "official": false,
    "total": 1,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "2848796e-1751-4e1f-a761-288e78b8ed76",
    "universeIds": [
     5206433511
@@ -312,10 +512,10 @@
    "createdAt": "2026-12-04T14:38:50.249Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/126449527829542",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -351,7 +551,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-dfb03f5010f8377201fff0a351f3dc7b/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T14:08:21.022Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/79182119528818",
    "sold": 1,
@@ -391,7 +591,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-4cf0ddb5127e1b95713e2a95ea9418f3/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T13:42:28.735Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/75971595624575",
    "sold": 0,
@@ -411,7 +611,7 @@
    "limited": true,
    "official": false,
    "total": 1,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "a6d4cc07-199d-47d8-b10e-206f41d27b21",
    "universeIds": [
     5206433511
@@ -432,10 +632,10 @@
    "createdAt": "2026-12-04T13:39:49.158Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/133483358895180",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -471,7 +671,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-27cabc10bad4522c3e872ddc18acd0fb/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T13:05:50.803Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/108644926098583",
    "sold": 1,
@@ -502,7 +702,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f139cfa2b07194b527b0616cd3016c67/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T13:04:39.564Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/130092474744600",
    "sold": 5,
@@ -542,7 +742,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-925a8add24a6840b0eb38b3813f3fae8/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T11:53:37.867Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108694606259195",
    "sold": 0,
@@ -582,7 +782,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b9fa56b7088af89eeca5ca1b946e7814/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T11:49:49.611Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/130306313620631",
    "sold": 0,
@@ -622,7 +822,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-5bd33e0fb3d61d7fcf59a09a0e1a68e0/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T11:32:31.512Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/116239630774411",
    "sold": 1,
@@ -662,7 +862,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-53b6556ac84bc4959d63401751333185/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T11:25:06.924Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/92394341553012",
    "sold": 0,
@@ -693,7 +893,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b250dc96a4ebcaa96c2523da2c655a1a/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T11:16:02.483Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/78150496550483",
    "sold": 1,
@@ -733,7 +933,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-0bd39244bafe9a72ef7be7d65624ad0a/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T11:01:41.303Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/119499532924053",
    "sold": 1,
@@ -773,7 +973,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c824431bad391650704504a5fe596a09/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T10:57:50.185Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/135023406879153",
    "sold": 0,
@@ -813,7 +1013,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-7bc3c3ad42cfbdba710b4655444d7592/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T10:57:03.767Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/113370656658719",
    "sold": 1,
@@ -853,7 +1053,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f75ef8881632846bb4efa5d2c3e404ac/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T10:51:57.554Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/70687520230640",
    "sold": 0,
@@ -893,7 +1093,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-dd7f2850879f4a69ddba0142caa32f83/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T10:48:06.191Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/139312523548998",
    "sold": 1,
@@ -933,7 +1133,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b8f2eb623cbaf9ef888400bfd3556a22/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:49:11.399Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/95592978221873",
    "sold": 1,
@@ -973,7 +1173,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b7d50c16bffa07aa9ee5cd3284021816/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:47:12.298Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/83460495282992",
    "sold": 1,
@@ -1013,7 +1213,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-5d775852ea4b185e0cf05c35203a1990/420/420/FrontAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:46:17.363Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/101658762596878",
    "sold": 1,
@@ -1053,7 +1253,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f3d7c20882e01a36977f6cf2c2446d79/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:45:15.786Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/72470667381289",
    "sold": 1,
@@ -1093,7 +1293,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-eb81e4f67da47ddd5dbecd8ac02af8bc/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:38:36.827Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/76100306421819",
    "sold": 1,
@@ -1133,7 +1333,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-df19edaf3a7ea465b94dab68d63cf93d/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T09:22:43.192Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/117657877343918",
    "sold": 1,
@@ -1173,7 +1373,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-bf451ff24af77e2cc28f8b251629d111/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T08:55:29.661Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/120892849641180",
    "sold": 1,
@@ -1204,7 +1404,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8f552e0ba90fcf039ac32b0e25bb152a/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T08:43:49.57Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/115876088654659",
    "sold": 1,
@@ -1244,7 +1444,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-2c7a4db8f5b3822492a0bf73fb13ab18/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T08:33:17.002Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/130231226337297",
    "sold": 1,
@@ -1284,7 +1484,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-39bd250abc43b293b4bee78cde7547c3/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T08:29:56.264Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/84112100372645",
    "sold": 1,
@@ -1324,7 +1524,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-4ff8150c8ec6328b0029f608c6595740/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T08:27:25.627Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/93729654802369",
    "sold": 1,
@@ -1364,7 +1564,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e15b115d37f86c5c2775838f220f7d05/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T08:22:24.672Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/112116164499890",
    "sold": 1,
@@ -1384,7 +1584,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 2964,
+   "remaining": 2627,
    "collectibleItemId": "6a793b87-b414-44c2-bff4-1e6e16f0ac6f",
    "universeIds": [
     9757678202
@@ -1404,11 +1604,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-de4fb71dd127b6188fc64e4ed376570c/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-04T08:14:43.753Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/123722472060201",
-   "sold": 2036,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2373,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -1424,7 +1624,7 @@
    "limited": true,
    "official": false,
    "total": 7,
-   "remaining": 7,
+   "remaining": 6,
    "collectibleItemId": "d594b10c-82d0-4094-a6a4-1147252efc17",
    "universeIds": [
     10764676017
@@ -1444,11 +1644,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-0b1e53426306d81f5ede44ea78d780c1/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T07:44:51.018Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/71815030361629",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -1464,7 +1664,7 @@
    "limited": true,
    "official": false,
    "total": 4,
-   "remaining": 4,
+   "remaining": 1,
    "collectibleItemId": "5f0f4919-c651-4419-b464-6062c9c51731",
    "universeIds": [
     10764676017
@@ -1484,11 +1684,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-79bb18acdda0977a2ec13326cead4bf9/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T07:40:03.877Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/100638028656412",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 3,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "misi",
@@ -1504,7 +1704,7 @@
    "limited": true,
    "official": false,
    "total": 1,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "4224d50b-4642-480f-bcca-0e26ad6aa4b2",
    "universeIds": [
     10764676017
@@ -1524,11 +1724,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-abc7e3ee2097fb1153de217563b70237/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T07:39:01.594Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
    "url": "https://www.roblox.com/catalog/75338421469377",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "misi",
@@ -1564,7 +1764,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f10b961f18ac2be024e336bdd1426512/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T07:30:07.888Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/72457876163358",
    "sold": 1,
@@ -1604,7 +1804,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c37b3fc0df08a087229ec7f5f70842f6/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T07:28:39.178Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/94028588672785",
    "sold": 1,
@@ -1644,7 +1844,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-9bf594b53c1df5905ebe9a27b68c2eb8/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T07:23:06.487Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/113659528923355",
    "sold": 1,
@@ -1664,7 +1864,7 @@
    "limited": true,
    "official": false,
    "total": 2,
-   "remaining": 2,
+   "remaining": 0,
    "collectibleItemId": "a34502d0-c8c2-42c1-aace-0855ac1d7da0",
    "universeIds": [
     5206433511
@@ -1684,11 +1884,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-9722b106672af377b56bfb09a5af3465/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T07:22:45.352Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
    "url": "https://www.roblox.com/catalog/89555568063776",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T09:52:55.705Z",
+   "sold": 2,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -1704,7 +1904,7 @@
    "limited": true,
    "official": false,
    "total": 11,
-   "remaining": 10,
+   "remaining": 9,
    "collectibleItemId": "b83b7c9b-4d85-4a9d-b7a3-b249e589c766",
    "universeIds": [
     10764676017
@@ -1724,11 +1924,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-f81f3eb4893cdef5e4aa21118af0e4d5/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T07:20:36.437Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/111756507549921",
-   "sold": 1,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -1755,7 +1955,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-58bdff2c26a02c3d64b04d6e5e2f246d/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T07:15:21.778Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/92211862434010",
    "sold": 1,
@@ -1775,7 +1975,7 @@
    "limited": true,
    "official": false,
    "total": 2,
-   "remaining": 2,
+   "remaining": 0,
    "collectibleItemId": "65359356-aae2-4610-8c40-1ea9167c534d",
    "universeIds": [
     5206433511
@@ -1795,11 +1995,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-6ab3518621b0caf49ca663eb793d0a92/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T07:00:25.834Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
    "url": "https://www.roblox.com/catalog/97321960460637",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T09:52:55.705Z",
+   "sold": 2,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -1835,7 +2035,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-726939e18c9dd50c329b93364a884b7f/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:46:54.901Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/140329705058673",
    "sold": 0,
@@ -1875,7 +2075,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-699a18b489096fbce2c926b4765d94e5/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:43:14.042Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/88036869367103",
    "sold": 1,
@@ -1915,7 +2115,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-a5ed985ce1f718cec7c32cbc101d79cb/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:41:43.747Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/73845517162880",
    "sold": 1,
@@ -1935,7 +2135,7 @@
    "limited": true,
    "official": false,
    "total": 10,
-   "remaining": 10,
+   "remaining": 8,
    "collectibleItemId": "b07ac2e4-9d08-42ac-9bf3-a5eaf585486c",
    "universeIds": [
     10764676017
@@ -1955,11 +2155,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-c01a63dbf97b88cd0177b0553268462e/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:40:59.212Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/134091662558297",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 2,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -1995,7 +2195,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-a8911c496a88d3d82a3ec83b779bbc2c/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:39:05.188Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108679965191270",
    "sold": 0,
@@ -2028,7 +2228,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-54f92cc6793f16dce010639fd579dc9d/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:33:38.311Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/119209451446065",
    "sold": 3,
@@ -2048,7 +2248,7 @@
    "limited": true,
    "official": false,
    "total": 6,
-   "remaining": 4,
+   "remaining": 3,
    "collectibleItemId": "c4a9eddf-e5d7-45b7-9751-1e1bcc033a2b",
    "universeIds": [
     10764676017
@@ -2068,11 +2268,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-aa5b3c84adaf9cc3db7b2afa482b9d80/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:26:18.199Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/77752279304082",
-   "sold": 2,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 3,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -2108,7 +2308,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-1e3a0dac8df5d3f656194455762e2149/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:23:26.621Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/96321953805525",
    "sold": 0,
@@ -2179,7 +2379,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-a7c5abb66fe4ef17458c8b7d0a88cc5d/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:13:44.453Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/86847592265616",
    "sold": 2,
@@ -2219,7 +2419,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-29840a90f87f92fd1ca826acaeb3dd18/420/420/JacketAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:11:57.263Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/86365179792386",
    "sold": 0,
@@ -2259,7 +2459,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8e407a3d2442423a23b479a77ab9686b/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:11:23.38Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/129973238549961",
    "sold": 1,
@@ -2279,7 +2479,7 @@
    "limited": true,
    "official": false,
    "total": 3,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "afafebed-12f5-4636-a2af-711db6240689",
    "universeIds": [
     10764676017
@@ -2300,10 +2500,10 @@
    "createdAt": "2026-12-04T06:10:40.64Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/74027320035724",
-   "sold": 2,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 3,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "misi",
@@ -2330,7 +2530,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-580a5089c6ceb56169bc9572bad1e267/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:08:23.09Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/125350772507893",
    "sold": 2,
@@ -2361,7 +2561,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-4f5bf7e40d53bcf93b0d7aa3a74f487f/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-04T06:05:09.148Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/117111410281475",
    "sold": 1,
@@ -2401,7 +2601,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c87b89c1b057c113373454fd67718529/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T06:00:39.833Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/91105641570862",
    "sold": 1,
@@ -2421,7 +2621,7 @@
    "limited": true,
    "official": false,
    "total": 30,
-   "remaining": 30,
+   "remaining": 0,
    "collectibleItemId": "b1b2378d-416d-4556-af56-ec9b93ba8d9c",
    "universeIds": [
     5206433511
@@ -2442,10 +2642,10 @@
    "createdAt": "2026-12-04T05:59:13.13Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/87697817039880",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T13:20:02.087Z",
+   "sold": 30,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -2481,7 +2681,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c1e1dc3af2b57f128bf9c6dbee2276e5/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T05:52:23.91Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/110181406629727",
    "sold": 0,
@@ -2521,7 +2721,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-9e266a321c467561cfafa3d4d34c1368/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T05:48:02.259Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/102059392883372",
    "sold": 1,
@@ -2561,7 +2761,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-58bf2ebee4a0a6fb2d23797aeecbe599/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T05:46:43.924Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/109973554221767",
    "sold": 1,
@@ -2601,7 +2801,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-9fffea648a7fc7db1b7c8d2ad9b4d2ef/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T05:44:04.445Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/122995360493562",
    "sold": 1,
@@ -2641,7 +2841,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-5056532ecd308d9caf8ca05406a7f24f/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T05:33:25.741Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/124205379922525",
    "sold": 1,
@@ -2681,7 +2881,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-df926a5952412189ba4c4d9a183577fb/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T05:17:54.308Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/95046442320727",
    "sold": 1,
@@ -2761,7 +2961,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-08905db4290f7f56970502bf307fcb34/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:53:09.985Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/105770841461440",
    "sold": 1,
@@ -2801,7 +3001,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-ddd884e928590f6ae324db1be7cc0629/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:51:05.836Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/113275625725696",
    "sold": 0,
@@ -2832,7 +3032,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e62273c756114f0e4643838a68e98235/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:44:20.907Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/95440240121909",
    "sold": 1,
@@ -2872,7 +3072,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b409a70c17ef0a99b52d06cc00489a6d/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:41:05.885Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/83135571221472",
    "sold": 1,
@@ -2912,7 +3112,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-debd25ad1db2cec59054a6cabbfe6bd6/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:37:56.685Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/91295039099865",
    "sold": 1,
@@ -2932,7 +3132,7 @@
    "limited": true,
    "official": false,
    "total": 1,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "310948fe-4bca-4103-8732-08bbf7aa0d7e",
    "universeIds": [
     5206433511
@@ -2952,11 +3152,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-b5da4e1077c8bd81bd7343a73055b3d1/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:30:51.937Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
    "url": "https://www.roblox.com/catalog/136542288393517",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -2992,7 +3192,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-1c7ce1636ecac9638989a82eaae567b3/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:30:29.737Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/119904382991229",
    "sold": 2,
@@ -3072,7 +3272,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c9b4460c8fa1be92c1c0be4dd28c78d1/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-04T04:28:01.61Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/110229543772118",
    "sold": 1,
@@ -3112,7 +3312,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-4c2ba03497e09ad1e87070ebebbce37c/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:21:42.474Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/108589588630534",
    "sold": 1,
@@ -3152,7 +3352,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-51bd478c6a2cd3aa5347080104eac2e1/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:21:27.952Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/135840380412926",
    "sold": 1,
@@ -3192,7 +3392,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c4af87d47d74a96c7352e61da394555e/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:19:18.748Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/114092055397449",
    "sold": 1,
@@ -3232,7 +3432,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8dad3729ece9fde664eb9f6909f39a50/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:16:55.014Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/102984889374778",
    "sold": 2,
@@ -3272,7 +3472,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-238e51505987020dfb2304fe6e9c2516/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:08:52.645Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/103459332133584",
    "sold": 2,
@@ -3303,7 +3503,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-5a94bac14d34804ca4caa70e85f1e393/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T04:03:34.859Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/113382188777372",
    "sold": 1,
@@ -3323,7 +3523,7 @@
    "limited": true,
    "official": false,
    "total": 1,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "b7ca8aea-f42e-42aa-852d-c8fa11bd6d4e",
    "universeIds": [
     5206433511
@@ -3344,10 +3544,10 @@
    "createdAt": "2026-12-04T04:02:12.408Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/133716822058159",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T14:40:42.496Z",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": true,
    "claimType": "kode",
@@ -3423,7 +3623,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8769b480f27046e5a6650b2417b38e23/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T03:52:24.546Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/116420170811535",
    "sold": 0,
@@ -3463,7 +3663,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-ac7aa33d009b54b10182d155dab2fb4d/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-04T03:38:08.571Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/106569454200206",
    "sold": 1,
@@ -3696,7 +3896,7 @@
      "universeId": 10778786851,
      "name": "[ FREE UGC ] SMB PARTY",
      "placeId": 77104293588461,
-     "playing": 22
+     "playing": 30
     }
    ],
    "description": "UGC",
@@ -3783,7 +3983,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f9a6bbe280995818c51e9beff74a25ab/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-04T03:06:55.221Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/123126724700348",
    "sold": 1,
@@ -5235,7 +5435,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-aba2b8c613f3d2f53296c40b9401e23b/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-03T23:30:58.979Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/72679267415822",
    "sold": 0,
@@ -5473,7 +5673,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-9d873eb9b2679a34558a764ec6258f28/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-03T23:08:28.35Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/102370121829467",
    "sold": 0,
@@ -5593,7 +5793,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-2bdcdef17197d2fdff7571467544d707/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-03T22:52:30.163Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108229993894847",
    "sold": 7,
@@ -5713,7 +5913,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-ffa031dc9a760117b9c16657622f1d30/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-03T22:39:17.527Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/77823563694213",
    "sold": 1,
@@ -5993,7 +6193,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-51a4f654d30442465f263fc780ff9647/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-03T22:09:53.612Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/74285710108219",
    "sold": 6,
@@ -6044,6 +6244,46 @@
    "claimWhy": "Game kode redeem"
   },
   {
+   "key": "asset:75229206783362",
+   "id": 75229206783362,
+   "type": "asset",
+   "name": "♡ lola necklace",
+   "creator": "logansbabyhmph",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 0,
+   "collectibleItemId": "93ad674d-43a2-440e-ba68-9178d912472d",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": null,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "lolas panda baby\n\ncharm /bow",
+   "image": "https://tr.rbxcdn.com/180DAY-9a08a1afbd864e4776c27a6819803853/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-03T22:05:01.675Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
+   "url": "https://www.roblox.com/catalog/75229206783362",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
+  {
    "key": "asset:81411656353432",
    "id": 81411656353432,
    "type": "asset",
@@ -6080,6 +6320,46 @@
    "stockChangedAt": "2026-12-04T13:20:02.087Z",
    "stale": false,
    "tiny": false,
+   "claimType": "kode",
+   "claimWhy": "Game kode redeem"
+  },
+  {
+   "key": "asset:91659049302141",
+   "id": 91659049302141,
+   "type": "asset",
+   "name": "♡ logan necklace",
+   "creator": "logansbabyhmph",
+   "creatorVerified": false,
+   "limited": true,
+   "official": false,
+   "total": 1,
+   "remaining": 0,
+   "collectibleItemId": "f841453e-273f-4fa8-aab2-3ef6805808cd",
+   "universeIds": [
+    5206433511
+   ],
+   "perUser": null,
+   "offSaleDeadline": null,
+   "where": "game",
+   "games": [
+    {
+     "universeId": 5206433511,
+     "name": "Flex UGC Codes",
+     "placeId": 15108736400,
+     "playing": 802
+    }
+   ],
+   "description": "logans my panda baby \n\ncharm /bow",
+   "image": "https://tr.rbxcdn.com/180DAY-6745bb0dd88d4ed09dd5143c4aad74f9/420/420/NeckAccessory/Png/noFilter",
+   "createdAt": "2026-12-03T22:04:02.874Z",
+   "firstSeen": "2026-12-04T18:45:56.559Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
+   "available": false,
+   "url": "https://www.roblox.com/catalog/91659049302141",
+   "sold": 1,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
+   "tiny": true,
    "claimType": "kode",
    "claimWhy": "Game kode redeem"
   },
@@ -6773,7 +7053,7 @@
    "limited": true,
    "official": false,
    "total": 10,
-   "remaining": 2,
+   "remaining": 0,
    "collectibleItemId": "9ded11bc-e9cd-481f-9782-7925b2e30576",
    "universeIds": [
     4715531191
@@ -6794,10 +7074,10 @@
    "createdAt": "2026-12-03T20:54:57.532Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
    "lastSeen": "2026-12-04T17:45:28.570Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/84183506645156",
-   "sold": 8,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 10,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -7953,7 +8233,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-c44cc05efa806bb2233bea68d895956a/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-03T18:16:23.614Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/95150141232516",
    "sold": 0,
@@ -8153,7 +8433,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-541fd5ad8fae2e07856d880b75523d08/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-03T17:51:32.646Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/74964229177906",
    "sold": 0,
@@ -8631,7 +8911,7 @@
    "url": "https://www.roblox.com/catalog/97626022887309",
    "sold": 0,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "kode",
    "claimWhy": "Game kode redeem"
@@ -8786,7 +9066,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-d2754f354def744afd4dda49b21d409d/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-03T15:16:42.487Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/129142487905784",
    "sold": 7,
@@ -8831,7 +9111,7 @@
    "url": "https://www.roblox.com/catalog/75205120296528",
    "sold": 0,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": true,
    "claimType": "kode",
    "claimWhy": "Game kode redeem"
@@ -8951,7 +9231,7 @@
    "url": "https://www.roblox.com/catalog/75582158075101",
    "sold": 0,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan"
@@ -9219,7 +9499,7 @@
      "universeId": 10773824385,
      "name": "[FREE UGC] Football World⚽",
      "placeId": 123440556936740,
-     "playing": 3
+     "playing": 4
     }
    ],
    "description": "Заходи в Мир Футбола 5 дней подряд и забери корону в ленте наград!",
@@ -9293,7 +9573,7 @@
    "limited": true,
    "official": false,
    "total": 15,
-   "remaining": 11,
+   "remaining": 10,
    "collectibleItemId": "2c3b2276-8e22-46ca-949c-21fef1960089",
    "universeIds": [
     5747316262,
@@ -9323,8 +9603,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/83417984700267",
-   "sold": 4,
-   "stockChangedAt": "2026-12-04T01:47:14.800Z",
+   "sold": 5,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -9487,7 +9767,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-91ef1cf1367d2107c488d8bb1e2ee513/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-03T12:59:41.042Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/118875869831810",
    "sold": 228,
@@ -10447,7 +10727,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-32ae3c35a5ee2fdd8f3f8705dc5e0692/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-03T07:22:22.353Z",
    "firstSeen": "2026-12-04T09:52:55.705Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/133361595267450",
    "sold": 2,
@@ -11450,8 +11730,8 @@
    "creatorVerified": false,
    "limited": true,
    "official": false,
-   "total": 15,
-   "remaining": 3,
+   "total": 20,
+   "remaining": 2,
    "collectibleItemId": "dad5e827-3407-4745-adb0-5c49243b4de2",
    "universeIds": [
     5206433511
@@ -11474,8 +11754,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/133855980696681",
-   "sold": 12,
-   "stockChangedAt": "2026-12-03T19:59:26.564Z",
+   "sold": 18,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -11571,7 +11851,7 @@
    "limited": true,
    "official": false,
    "total": 350,
-   "remaining": 345,
+   "remaining": 344,
    "collectibleItemId": "62474c9b-8db4-4663-8a77-00549e2da925",
    "universeIds": [
     5620600327
@@ -11594,8 +11874,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/77750869402631",
-   "sold": 5,
-   "stockChangedAt": "2026-12-04T13:20:02.087Z",
+   "sold": 6,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -12031,7 +12311,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f7f6f8a17ed96f6c540e8159efae16e6/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-03T02:43:18.442Z",
    "firstSeen": "2026-12-04T08:39:25.550Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/101264315331562",
    "sold": 1,
@@ -12391,7 +12671,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b7278f031dd7fd8c7fdf808cfc693207/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-03T01:26:48.487Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/108758388803768",
    "sold": 0,
@@ -12551,7 +12831,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-a50e311151b6cebd6946da6d78e630f9/420/420/Hat/Png/noFilter",
    "createdAt": "2026-12-03T01:00:28.794Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/133725556596460",
    "sold": 0,
@@ -13891,7 +14171,7 @@
    "limited": true,
    "official": false,
    "total": 37,
-   "remaining": 5,
+   "remaining": 4,
    "collectibleItemId": "d9aeb5c6-1cdc-450d-8b03-59eb5e92ae71",
    "universeIds": [
     5206433511
@@ -13914,8 +14194,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/136817749101314",
-   "sold": 32,
-   "stockChangedAt": "2026-12-04T05:55:13.472Z",
+   "sold": 33,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -15153,7 +15433,7 @@
    "limited": true,
    "official": false,
    "total": 100,
-   "remaining": 100,
+   "remaining": 27,
    "collectibleItemId": "9e076e40-0a25-4c6d-8112-1f194c2b9139",
    "universeIds": [
     4924516231
@@ -15173,11 +15453,11 @@
    "image": "https://tr.rbxcdn.com/180DAY-85fd82113d9804bca3e7ca9462ad48ea/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-12-02T16:18:14.552Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/80135863758706",
-   "sold": 0,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 73,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -21095,7 +21375,7 @@
    "limited": true,
    "official": false,
    "total": 50,
-   "remaining": 42,
+   "remaining": 41,
    "collectibleItemId": "e8937206-338d-4073-8b0b-9541f43cd5b6",
    "universeIds": [
     10777027091
@@ -21118,8 +21398,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/104983408214946",
-   "sold": 8,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 9,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -21415,7 +21695,7 @@
    "limited": true,
    "official": false,
    "total": 500,
-   "remaining": 11,
+   "remaining": 10,
    "collectibleItemId": "c25e440d-3caf-4caa-be34-ae639585e97f",
    "universeIds": [
     10765281597
@@ -21438,8 +21718,8 @@
    "lastSeen": "2026-12-03T18:02:47.450Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/98769338848400",
-   "sold": 489,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 490,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -22484,7 +22764,7 @@
    "limited": true,
    "official": false,
    "total": 500,
-   "remaining": 166,
+   "remaining": 159,
    "collectibleItemId": "16317c59-35b0-4861-b35c-1ffc2569387c",
    "universeIds": [
     10765281597
@@ -22507,8 +22787,8 @@
    "lastSeen": "2026-12-03T18:02:47.450Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/94167843500697",
-   "sold": 334,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 341,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -24204,7 +24484,7 @@
    "limited": true,
    "official": false,
    "total": 50,
-   "remaining": 23,
+   "remaining": 22,
    "collectibleItemId": "c11a9045-b869-4edf-aaa2-fdf18dfb5cd8",
    "universeIds": [
     10767056884
@@ -24217,7 +24497,7 @@
      "universeId": 10767056884,
      "name": "Roll To Earn UGC",
      "placeId": 103922585645445,
-     "playing": 30
+     "playing": 23
     }
    ],
    "description": "so cute its adorable made for small heads",
@@ -24227,8 +24507,8 @@
    "lastSeen": "2026-12-03T18:02:47.450Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/103136399460179",
-   "sold": 27,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 28,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -25909,9 +26189,9 @@
    "games": [
     {
      "universeId": 10774456979,
-     "name": "[🎁 FREE UGC] Moshy",
+     "name": "Moshy",
      "placeId": 87902102159420,
-     "playing": 12
+     "playing": 18
     }
    ],
    "description": "Complete the special Christmas mission to unlock this exclusive Moshy Reindeer Dominus!\n\n🦌 Only 10 copies available!\n\n🔗 Play MOSHY: https://www.roblox.com/games/87902102159420",
@@ -26029,9 +26309,9 @@
    "games": [
     {
      "universeId": 10774456979,
-     "name": "[🎁 FREE UGC] Moshy",
+     "name": "Moshy",
      "placeId": 87902102159420,
-     "playing": 12
+     "playing": 18
     }
    ],
    "description": "A festive Christmas Dominus for the weekly Top 10 players! Climb the leaderboard and claim this exclusive Moshy UGC.\n\n🎄 Only 10 copies available!\n\n🔗 Play MOSHY: https://www.roblox.com/games/87902102159420",
@@ -26271,7 +26551,7 @@
      "universeId": 9673064396,
      "name": "[Club 🎶] Young Stunna District",
      "placeId": 81419750922892,
-     "playing": 374
+     "playing": 330
     }
    ],
    "description": "YSD Cropped Bandana for Young Stunna District Enjoyers",
@@ -26378,7 +26658,7 @@
    "limited": true,
    "official": false,
    "total": 6850,
-   "remaining": 4616,
+   "remaining": 4596,
    "collectibleItemId": "e24814e8-7dda-4872-9a35-b6049bd24346",
    "universeIds": [
     8360859439
@@ -26401,8 +26681,8 @@
    "lastSeen": "2026-12-03T06:00:09.741Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/105584736415432",
-   "sold": 2234,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2254,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -26458,7 +26738,7 @@
    "limited": true,
    "official": false,
    "total": 10300,
-   "remaining": 6489,
+   "remaining": 6473,
    "collectibleItemId": "f327d407-0df3-435a-9ea6-d2ef0c0ac135",
    "universeIds": [
     8360859439
@@ -26481,8 +26761,8 @@
    "lastSeen": "2026-12-03T06:00:09.741Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/102176278810502",
-   "sold": 3811,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 3827,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -26591,7 +26871,7 @@
      "universeId": 9673064396,
      "name": "[Club 🎶] Young Stunna District",
      "placeId": 81419750922892,
-     "playing": 374
+     "playing": 330
     }
    ],
    "description": "A semi emissive cargo shorts for y2k and young stunna district enjoyers",
@@ -26751,7 +27031,7 @@
      "universeId": 9673064396,
      "name": "[Club 🎶] Young Stunna District",
      "placeId": 81419750922892,
-     "playing": 374
+     "playing": 330
     }
    ],
    "description": "An emissive pants for YSD and y2k enjoyers",
@@ -26942,7 +27222,7 @@
      "universeId": 10779904611,
      "name": "Obby For Free Outfits 🎁",
      "placeId": 131006573334353,
-     "playing": 106
+     "playing": 60
     }
    ],
    "description": "[⭐️] Checkout for more FREE UGC at:\nhttps://www.roblox.com/games/131006573334353/Obby-For-Free-Outfits",
@@ -26982,7 +27262,7 @@
      "universeId": 10779904611,
      "name": "Obby For Free Outfits 🎁",
      "placeId": 131006573334353,
-     "playing": 106
+     "playing": 60
     }
    ],
    "description": "[⭐️] Checkout for more FREE UGC at:\nhttps://www.roblox.com/games/131006573334353/Obby-For-Free-Outfits",
@@ -27036,7 +27316,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-1d99652a666b8d8c351086f2100cd4e4/420/420/PantsAccessory/Png/noFilter",
    "createdAt": "2026-12-01T08:20:52.493Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/77137075374360",
    "sold": 2,
@@ -27636,7 +27916,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e1f8ae6eac0582055ad5fb24ec9fd43a/420/420/FrontAccessory/Png/noFilter",
    "createdAt": "2026-12-01T06:19:52.061Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/81716405621951",
    "sold": 1,
@@ -27676,7 +27956,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8ad063b6e25405c626da78ca402c96b1/420/420/FrontAccessory/Png/noFilter",
    "createdAt": "2026-12-01T06:17:47.331Z",
    "firstSeen": "2026-12-04T16:43:28.657Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/90186296477854",
    "sold": 1,
@@ -28029,7 +28309,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8fca27fce58901f1e3782a9f36a09362/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2026-12-01T05:34:43.238Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/128701357436281",
    "sold": 1,
@@ -28542,7 +28822,7 @@
      "universeId": 9673064396,
      "name": "[Club 🎶] Young Stunna District",
      "placeId": 81419750922892,
-     "playing": 374
+     "playing": 330
     }
    ],
    "description": "A slightly emmisive red jacket",
@@ -30509,7 +30789,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-7aa13e496a2b79490458f806f3a09add/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-11-30T23:50:47.344Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/98048187871592",
    "sold": 0,
@@ -30549,7 +30829,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-2ba0f3dfd5854cb1aa02c90525a65ac7/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-11-30T23:49:29.424Z",
    "firstSeen": "2026-12-04T13:20:02.087Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/125988906993001",
    "sold": 0,
@@ -30589,7 +30869,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e0ddf414fd75bbb86c2a9ba082acfc37/420/420/WaistAccessory/Png/noFilter",
    "createdAt": "2026-11-30T23:46:44.117Z",
    "firstSeen": "2026-12-04T14:40:42.496Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/117339681206240",
    "sold": 2,
@@ -33078,7 +33358,7 @@
    "limited": true,
    "official": false,
    "total": 500,
-   "remaining": 139,
+   "remaining": 138,
    "collectibleItemId": "7fe5e73e-6429-4e4a-b9c4-3810ec12370a",
    "universeIds": [
     10765281597
@@ -33101,8 +33381,8 @@
    "lastSeen": "2026-12-01T03:40:34.877Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/113662564921496",
-   "sold": 361,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 362,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -33762,7 +34042,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-05022fcb236722c5c6832b09f18c8111/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-30T16:34:46.419Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": false,
    "url": "https://www.roblox.com/catalog/107644104632455",
    "sold": 6,
@@ -34057,7 +34337,7 @@
      "universeId": 10779904611,
      "name": "Obby For Free Outfits 🎁",
      "placeId": 131006573334353,
-     "playing": 106
+     "playing": 60
     }
    ],
    "description": "[⭐️] Checkout for more FREE UGC at:\nhttps://www.roblox.com/games/131006573334353/Obby-For-Free-Outfits",
@@ -34217,7 +34497,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-fd8bbae5aa5a82212291277a6d7b16f6/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-30T15:53:08.08Z",
    "firstSeen": "2026-12-04T15:44:53.824Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/134323543637313",
    "sold": 0,
@@ -34370,7 +34650,7 @@
      "universeId": 10779904611,
      "name": "Obby For Free Outfits 🎁",
      "placeId": 131006573334353,
-     "playing": 106
+     "playing": 60
     }
    ],
    "description": "[⭐️] Checkout for more FREE UGC at:\nhttps://www.roblox.com/games/131006573334353/Obby-For-Free-Outfits",
@@ -34690,7 +34970,7 @@
      "universeId": 10052826628,
      "name": "[EVENT UGC] Nusa Rhythm",
      "placeId": 124387234347210,
-     "playing": 0
+     "playing": 1
     }
    ],
    "description": "Forged from pure glacial shards with a radiant cyan glow. Shine bright with the Frostbound Crystal. ❄️✨",
@@ -37590,7 +37870,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37670,7 +37950,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37710,7 +37990,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37750,7 +38030,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37830,7 +38110,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37870,7 +38150,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -37910,7 +38190,7 @@
      "universeId": 10766025872,
      "name": "NAMD Community AFK for UGC",
      "placeId": 122313975671002,
-     "playing": 85
+     "playing": 88
     }
    ],
    "description": "Exclusive to the Namd Community AFK for ugc game",
@@ -40141,7 +40421,7 @@
      "universeId": 10779959913,
      "name": "🛍️ Avatar Shop",
      "placeId": 122932315185693,
-     "playing": 35
+     "playing": 42
     }
    ],
    "description": "🎮 get here: https://www.roblox.com/games/122932315185693/Avatar-Shop",
@@ -44375,7 +44655,7 @@
    "url": "https://www.roblox.com/catalog/133135128021660",
    "sold": 4,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": true,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar"
@@ -45670,7 +45950,7 @@
    "limited": true,
    "official": false,
    "total": 20,
-   "remaining": 16,
+   "remaining": 15,
    "collectibleItemId": "d025b2b5-2874-403e-88cd-2aaf707b8832",
    "universeIds": [
     5206433511
@@ -45693,8 +45973,8 @@
    "lastSeen": "2026-11-30T20:00:58.016Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/90515843779120",
-   "sold": 4,
-   "stockChangedAt": "2026-12-04T11:56:30.127Z",
+   "sold": 5,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -45730,7 +46010,7 @@
      "universeId": 7238210876,
      "name": "Find The Oranges (131)",
      "placeId": 119623628553376,
-     "playing": 19
+     "playing": 14
     }
    ],
    "description": "Fifth album from The Silly Burgers, Released 28 November 2026. Recording was created between developing the Revamp Update",
@@ -46083,7 +46363,7 @@
      "universeId": 1053132402,
      "name": "Obby Creator",
      "placeId": 2913303231,
-     "playing": 1662
+     "playing": 1384
     }
    ],
    "description": "최종의 왕관을 얻으면 얻을 수 있습니다",
@@ -51045,7 +51325,7 @@
    "url": "https://www.roblox.com/catalog/137774309554878",
    "sold": 17,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan"
@@ -55036,7 +55316,7 @@
    "url": "https://www.roblox.com/catalog/129236579649799",
    "sold": 1,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan"
@@ -63452,7 +63732,7 @@
    "limited": true,
    "official": false,
    "total": 1000,
-   "remaining": 635,
+   "remaining": 634,
    "collectibleItemId": "ed9954ed-a539-4615-b007-38575e23698b",
    "universeIds": [
     7554119808
@@ -63475,8 +63755,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/129153417826286",
-   "sold": 365,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 366,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -66235,7 +66515,7 @@
    "url": "https://www.roblox.com/catalog/86469922591594",
    "sold": 0,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": true,
    "claimType": "kode",
    "claimWhy": "Game kode redeem"
@@ -66543,7 +66823,7 @@
      "universeId": 10350897623,
      "name": "Toritoland",
      "placeId": 138101744561060,
-     "playing": 9
+     "playing": 11
     }
    ],
    "description": "Dale un toque de color a tu avatar con este paraguas azul turquesa, decorado con detalles de Pucará. Un accesorio llamativo para recorrer Toritolandia con estilo y llevar protección a donde vayas.",
@@ -71848,7 +72128,7 @@
    "limited": true,
    "official": false,
    "total": 700,
-   "remaining": 237,
+   "remaining": 225,
    "collectibleItemId": "f5fa2da5-9e7e-4d6a-b2a8-5ff69a3d24cd",
    "universeIds": [
     7161027379,
@@ -71878,8 +72158,8 @@
    "lastSeen": "2026-12-04T15:44:53.824Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/116505417386879",
-   "sold": 463,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 475,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -74946,7 +75226,7 @@
      "universeId": 10052826628,
      "name": "[EVENT UGC] Nusa Rhythm",
      "placeId": 124387234347210,
-     "playing": 0
+     "playing": 1
     }
    ],
    "description": "Exclusive glowing glacial crown forged for true legends of the night. Featuring radiant cyan ice horns designed to shine bright on any stage or party. ❄️✨",
@@ -84520,7 +84800,7 @@
    "limited": true,
    "official": false,
    "total": 3000,
-   "remaining": 1471,
+   "remaining": 1461,
    "collectibleItemId": "513d6f57-8dfb-4500-87eb-25fa1ca0a8b7",
    "universeIds": [
     4018794732,
@@ -84559,8 +84839,8 @@
    "lastSeen": "2026-11-30T23:57:58.037Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/117667127503912",
-   "sold": 1529,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1539,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -84869,7 +85149,7 @@
      "universeId": 6235562577,
      "name": "Hex Mall - UGC Store",
      "placeId": 18394280972,
-     "playing": 0
+     "playing": 3
     }
    ],
    "description": "Wear your Grand Slam bragging rights. A gleaming Six Nations medal on a chunky gold chain, earned by completing the toughest quest of Medal Weekend. Only 50 available in hex.",
@@ -94625,7 +94905,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 7404,
+   "remaining": 7391,
    "collectibleItemId": "0918e59b-119a-483e-bd4f-e4b487038b55",
    "universeIds": [
     7554119808
@@ -94648,8 +94928,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/123687134236682",
-   "sold": 2596,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2609,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -99416,7 +99696,7 @@
    "limited": true,
    "official": false,
    "total": 2000,
-   "remaining": 1653,
+   "remaining": 1652,
    "collectibleItemId": "eb339323-9b5b-4868-b587-1b0ad9228edc",
    "universeIds": [
     4681964139
@@ -99439,8 +99719,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/114889684735257",
-   "sold": 347,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 348,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -101938,7 +102218,7 @@
      "universeId": 10778687488,
      "name": "[FREE UGC] Mandarin Factory",
      "placeId": 135731489235051,
-     "playing": 116
+     "playing": 110
     }
    ],
    "description": "https://www.roblox.com/communities/107804826/MaxFun-Community#!/about",
@@ -104470,7 +104750,7 @@
    "url": "https://www.roblox.com/catalog/92678894316686",
    "sold": 4,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan"
@@ -107424,7 +107704,7 @@
    "limited": true,
    "official": false,
    "total": 500,
-   "remaining": 136,
+   "remaining": 135,
    "collectibleItemId": "ee21ff18-a215-4e04-990a-0a1c445be4cb",
    "universeIds": [
     10765281597
@@ -107447,8 +107727,8 @@
    "lastSeen": "2026-11-27T04:01:52.762Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/135087769628919",
-   "sold": 364,
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "sold": 365,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -124658,7 +124938,7 @@
    "url": "https://www.roblox.com/catalog/103593062665662",
    "sold": 18,
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false,
+   "stale": true,
    "tiny": false,
    "claimType": "kode",
    "claimWhy": "Game kode redeem"
@@ -133236,7 +133516,7 @@
    "limited": true,
    "official": false,
    "total": 300,
-   "remaining": 254,
+   "remaining": 247,
    "collectibleItemId": "874c9139-97d0-445f-b10b-13208e953066",
    "universeIds": [
     10013986416
@@ -133259,8 +133539,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/106898632774414",
-   "sold": 46,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 53,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -143048,7 +143328,7 @@
    "limited": true,
    "official": false,
    "total": 51,
-   "remaining": 1,
+   "remaining": 0,
    "collectibleItemId": "d384a679-af85-4629-aeae-e510f14c503e",
    "universeIds": [
     9749754311
@@ -143069,10 +143349,10 @@
    "createdAt": "2026-11-21T04:28:59.401Z",
    "firstSeen": "2026-11-21T08:32:11.083Z",
    "lastSeen": "2026-11-21T14:45:01.127Z",
-   "available": true,
+   "available": false,
    "url": "https://www.roblox.com/catalog/130319235484290",
-   "sold": 50,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 51,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -145410,7 +145690,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-6552fc459e1ceefb36a2daca01180254/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-21T01:38:57.712Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/105014841589427",
    "sold": 2,
@@ -150905,7 +151185,7 @@
    "limited": true,
    "official": false,
    "total": 300,
-   "remaining": 115,
+   "remaining": 114,
    "collectibleItemId": "e2619d1b-f181-454f-879d-7060cb19721f",
    "universeIds": [
     5206433511,
@@ -150935,8 +151215,8 @@
    "lastSeen": "2026-11-27T10:04:29.052Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/107977001291678",
-   "sold": 185,
-   "stockChangedAt": "2026-12-04T10:53:00.490Z",
+   "sold": 186,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -153026,7 +153306,7 @@
    "limited": true,
    "official": false,
    "total": 7500,
-   "remaining": 3751,
+   "remaining": 3700,
    "collectibleItemId": "bd278204-3168-463e-bb62-f73a1d4c4fae",
    "universeIds": [
     2711375305
@@ -153049,8 +153329,8 @@
    "lastSeen": "2026-11-21T04:14:11.319Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/103184733889319",
-   "sold": 3749,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 3800,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -168500,14 +168780,14 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "tbd",
    "image": "https://tr.rbxcdn.com/180DAY-989bf058fecc5317fdf5d22870434513/420/420/AvatarBackground/Png/noFilter",
    "createdAt": "2026-11-19T03:25:57.414Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/96343689100671",
    "sold": 0,
@@ -171777,7 +172057,7 @@
    "creatorVerified": false,
    "limited": true,
    "total": 1000,
-   "remaining": 833,
+   "remaining": 832,
    "collectibleItemId": "8deda367-3e67-4bd0-81f8-b04581370099",
    "universeIds": [
     10013986416
@@ -171800,11 +172080,11 @@
    "lastSeen": "2026-11-20T09:04:15.725Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/118317019812055",
-   "sold": 167,
+   "sold": 168,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "official": false
   },
@@ -189895,14 +190175,14 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "Setting up lights for the season can be messy",
    "image": "https://tr.rbxcdn.com/180DAY-11df633280d50e95ae96efd9387e81c5/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-17T00:21:30.885Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/75942211339508",
    "sold": 0,
@@ -190145,7 +190425,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "Mercy for the humble, eternal frost for the greedy",
@@ -212706,7 +212986,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-fcf57a4deb1ed1a580525264b1dea018/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-14T21:25:42.895Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/120994153908735",
    "sold": 1,
@@ -214773,7 +215053,7 @@
    "claimType": "beli",
    "claimWhy": "Deskripsi menyebut Robux/beli",
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false
+   "stale": true
   },
   {
    "key": "asset:84806470926515",
@@ -222636,14 +222916,14 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "*clipping sound* *clipping sound* *clipping sound*",
    "image": "https://tr.rbxcdn.com/180DAY-4b5cc9ad77a2b93e81ce867e272bfd34/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2026-11-13T23:31:41.813Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/111011570687919",
    "sold": 0,
@@ -223330,7 +223610,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "It's getting cold outside...",
@@ -225178,7 +225458,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-a9df46e24452e86f3e7e6752a179d009/420/420/Hat/Png/noFilter",
    "createdAt": "2026-11-13T18:55:25.188Z",
    "firstSeen": "2026-12-04T07:07:54.254Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/138662545225623",
    "sold": 2,
@@ -233862,7 +234142,7 @@
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan",
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false
+   "stale": true
   },
   {
    "key": "asset:85862993842772",
@@ -235269,7 +235549,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 7791,
+   "remaining": 7788,
    "collectibleItemId": "11e1c847-df5c-4f5e-8f54-7a6d12aae3c2",
    "universeIds": [
     7554119808
@@ -235292,11 +235572,11 @@
    "lastSeen": "2026-11-17T04:12:43.765Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/82506741707776",
-   "sold": 2209,
+   "sold": 2212,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -235691,7 +235971,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 2068,
+   "remaining": 2064,
    "collectibleItemId": "82b52996-de84-4e81-b4ce-86eff66adda9",
    "universeIds": [
     7554119808
@@ -235714,11 +235994,11 @@
    "lastSeen": "2026-11-17T03:11:35.518Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/133458388164664",
-   "sold": 2932,
+   "sold": 2936,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -235769,7 +236049,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 2421,
+   "remaining": 2404,
    "collectibleItemId": "ed2cdb56-4ffe-499c-b633-6713eb3c9944",
    "universeIds": [
     7554119808
@@ -235792,11 +236072,11 @@
    "lastSeen": "2026-11-17T03:11:35.518Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/113036706872411",
-   "sold": 7579,
+   "sold": 7596,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -236943,7 +237223,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 6630,
+   "remaining": 6626,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -236963,14 +237243,14 @@
    "url": "https://www.roblox.com/catalog/107516267836070",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "6d3efffe-659f-4440-b1d1-682089e5ba5f",
-   "sold": 3370,
+   "sold": 3374,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -237244,7 +237524,7 @@
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan",
    "stockChangedAt": "2026-12-03T18:02:47.450Z",
-   "stale": false
+   "stale": true
   },
   {
    "key": "asset:109087042676599",
@@ -237752,7 +238032,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4711,
+   "remaining": 4710,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -237772,14 +238052,14 @@
    "url": "https://www.roblox.com/catalog/82854616934529",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "e113705d-e906-41ad-bd13-898fb3e01ca9",
-   "sold": 289,
+   "sold": 290,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -237909,7 +238189,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4598,
+   "remaining": 4597,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -237929,14 +238209,14 @@
    "url": "https://www.roblox.com/catalog/111726121433362",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "223ed047-b17b-49e2-8be2-280bc32d9a49",
-   "sold": 402,
+   "sold": 403,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -237948,7 +238228,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 8020,
+   "remaining": 8019,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -237968,14 +238248,14 @@
    "url": "https://www.roblox.com/catalog/97358877444542",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "c83802e8-f417-4e0f-a3d7-a7cf56da1ba9",
-   "sold": 1980,
+   "sold": 1981,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -237987,7 +238267,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 3720,
+   "remaining": 3715,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238007,14 +238287,14 @@
    "url": "https://www.roblox.com/catalog/117916203325968",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "2ca84a58-3c5d-420b-a4df-5068ea6b323e",
-   "sold": 1280,
+   "sold": 1285,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238182,7 +238462,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4858,
+   "remaining": 4854,
    "collectibleItemId": "fb96e4ac-8e78-4a45-a3e2-d53694b54c6b",
    "universeIds": [
     7554119808
@@ -238205,11 +238485,11 @@
    "lastSeen": "2026-11-17T04:12:43.765Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/100867526042582",
-   "sold": 142,
+   "sold": 146,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238221,7 +238501,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4464,
+   "remaining": 4463,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238241,14 +238521,14 @@
    "url": "https://www.roblox.com/catalog/76920525061812",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "24548cf5-749d-4ae0-8f16-d8a1e53c0fc6",
-   "sold": 536,
+   "sold": 537,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238260,7 +238540,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 2347,
+   "remaining": 2343,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238280,14 +238560,14 @@
    "url": "https://www.roblox.com/catalog/79215920972766",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "5d04b78c-50e5-45cd-b01c-248059a5a39d",
-   "sold": 2653,
+   "sold": 2657,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238299,7 +238579,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 867,
+   "remaining": 853,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238319,14 +238599,14 @@
    "url": "https://www.roblox.com/catalog/93874743872256",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "3b5a6648-4d36-4e71-8f6d-5fbd9ad0ebe4",
-   "sold": 4133,
+   "sold": 4147,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238338,7 +238618,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4160,
+   "remaining": 4157,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238358,14 +238638,14 @@
    "url": "https://www.roblox.com/catalog/135564349080879",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "69c3c7db-7800-49cf-9302-1369db6680e1",
-   "sold": 840,
+   "sold": 843,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238377,7 +238657,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 8663,
+   "remaining": 8656,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238397,14 +238677,14 @@
    "url": "https://www.roblox.com/catalog/109976621704826",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "54416984-3482-415d-9e8d-221cdd50f075",
-   "sold": 1337,
+   "sold": 1344,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238416,7 +238696,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4305,
+   "remaining": 4304,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238436,14 +238716,14 @@
    "url": "https://www.roblox.com/catalog/118230968744955",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "1dde5320-553e-46e3-a68d-eeae65e33df0",
-   "sold": 695,
+   "sold": 696,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T14:40:42.496Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -238455,7 +238735,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 2830,
+   "remaining": 2822,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -238475,14 +238755,14 @@
    "url": "https://www.roblox.com/catalog/102723250200129",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "e09d683e-442f-4493-b24e-7c645fe42be3",
-   "sold": 2170,
+   "sold": 2178,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -250833,7 +251113,7 @@
    "limited": true,
    "official": false,
    "total": 300,
-   "remaining": 22,
+   "remaining": 21,
    "collectibleItemId": "091e0a19-5253-4c21-9932-cd240192edb1",
    "universeIds": [
     5206433511,
@@ -250863,8 +251143,8 @@
    "lastSeen": "2026-11-21T11:57:41.288Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/97359513921111",
-   "sold": 278,
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "sold": 279,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "kode",
@@ -251142,7 +251422,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "will follow you as long as you don't fly",
@@ -252446,7 +252726,7 @@
    "creatorVerified": false,
    "limited": true,
    "total": 22,
-   "remaining": 2,
+   "remaining": 1,
    "collectibleItemId": "40a8a63a-dd33-409a-a3d4-28a8aa29bde5",
    "universeIds": [
     10513472438,
@@ -252476,11 +252756,11 @@
    "lastSeen": "2026-11-17T01:00:28.274Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/93454047682041",
-   "sold": 20,
+   "sold": 21,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Deskripsi menyebut Robux/beli",
-   "stockChangedAt": "2026-12-04T14:40:42.496Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -256138,7 +256418,7 @@
    "limited": true,
    "official": false,
    "total": 1500,
-   "remaining": 757,
+   "remaining": 751,
    "collectibleItemId": "cf175ee8-50c0-4955-a504-2b1bb320bdef",
    "universeIds": [
     2711375305
@@ -256161,8 +256441,8 @@
    "lastSeen": "2026-11-21T00:04:25.111Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/115823411606942",
-   "sold": 743,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 749,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -256418,7 +256698,7 @@
    "limited": true,
    "official": false,
    "total": 4000,
-   "remaining": 1580,
+   "remaining": 1555,
    "collectibleItemId": "bb1fc185-4c52-4190-9c46-b62a57fe3a2a",
    "universeIds": [
     2711375305
@@ -256441,8 +256721,8 @@
    "lastSeen": "2026-11-21T05:17:38.357Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/102040764362260",
-   "sold": 2420,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2445,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -257342,7 +257622,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "Will guide you through the darkest of nights",
@@ -257382,7 +257662,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "short names are overrated",
@@ -257422,7 +257702,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "phew (gray edition)",
@@ -257463,7 +257743,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     },
     {
      "universeId": 56266217,
@@ -257509,14 +257789,14 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "I don't think you can dodge that one",
    "image": "https://tr.rbxcdn.com/180DAY-efe0050a6d501dc1c165d94f3af99417/420/420/ShoulderAccessory/Png/noFilter",
    "createdAt": "2026-11-06T19:59:26.311Z",
    "firstSeen": "2026-12-04T17:45:28.570Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/127295463263832",
    "sold": 0,
@@ -257549,7 +257829,7 @@
      "universeId": 6759945246,
      "name": "Medal Hub",
      "placeId": 97365084040300,
-     "playing": 21
+     "playing": 16
     }
    ],
    "description": "Goes 0 to 100 but also 100 to 0",
@@ -259581,7 +259861,7 @@
    "limited": true,
    "official": false,
    "total": 1750,
-   "remaining": 838,
+   "remaining": 836,
    "collectibleItemId": "760bb105-9bf9-46a6-9e2d-b02b843dae32",
    "universeIds": [
     10472702403
@@ -259594,7 +259874,7 @@
      "universeId": 10472702403,
      "name": "Food Heroes by Banco Alimentare®",
      "placeId": 105946460830851,
-     "playing": 24
+     "playing": 26
     }
    ],
    "description": "It's time to become a true hero! Put on your Food Hero Cape and get ready to make a difference, because even the smallest actions can lead to great achievements!",
@@ -259604,8 +259884,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/76286161515213",
-   "sold": 912,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 914,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "?",
@@ -261057,7 +261337,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 3120,
+   "remaining": 3116,
    "collectibleItemId": "f4d72bfb-f50a-42b1-a939-d6800eb88a60",
    "universeIds": [
     10415411777
@@ -261080,8 +261360,8 @@
    "lastSeen": "2026-11-27T04:01:52.762Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/130938188177073",
-   "sold": 1880,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1884,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -261097,7 +261377,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 2785,
+   "remaining": 2779,
    "collectibleItemId": "d499fc75-439f-4a75-9489-1380cb1e24b8",
    "universeIds": [
     10415411777
@@ -261120,8 +261400,8 @@
    "lastSeen": "2026-11-30T23:57:58.037Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/114876314596903",
-   "sold": 2215,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2221,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -261137,7 +261417,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 2717,
+   "remaining": 2712,
    "collectibleItemId": "780c88f6-b1a7-4825-91d9-ef603000c6cf",
    "universeIds": [
     10415411777
@@ -261160,8 +261440,8 @@
    "lastSeen": "2026-11-24T01:42:49.719Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/128265652913139",
-   "sold": 2283,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 2288,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -261177,7 +261457,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 3402,
+   "remaining": 3387,
    "collectibleItemId": "01744677-1feb-44ea-95ec-a0f45a67834b",
    "universeIds": [
     10415411777
@@ -261200,8 +261480,8 @@
    "lastSeen": "2026-12-04T05:55:13.472Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/129917967494139",
-   "sold": 1598,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1613,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "misi",
@@ -261217,7 +261497,7 @@
    "limited": true,
    "official": false,
    "total": 500,
-   "remaining": 146,
+   "remaining": 145,
    "collectibleItemId": "822f426b-5fc8-4a92-ba85-e33836c6ed0a",
    "universeIds": [
     7463306473
@@ -261230,7 +261510,7 @@
      "universeId": 7463306473,
      "name": "Avatar Catalog [BETA]",
      "placeId": 91718202532951,
-     "playing": 109
+     "playing": 42
     }
    ],
    "description": "https://www.roblox.com/games/91718202532951/Tycoon-Company-Catalog",
@@ -261240,8 +261520,8 @@
    "lastSeen": "2026-12-02T17:03:24.653Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/133652381693792",
-   "sold": 354,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 355,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -263723,7 +264003,7 @@
    "limited": true,
    "official": false,
    "total": 15,
-   "remaining": 10,
+   "remaining": 9,
    "collectibleItemId": "a63c1966-ab6d-4955-92eb-5aee66fcbb96",
    "universeIds": [
     10382750148
@@ -263746,9 +264026,9 @@
    "lastSeen": "2026-11-28T18:55:05.730Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/71216415289248",
-   "sold": 5,
-   "stockChangedAt": "2026-12-01T05:53:50.572Z",
-   "stale": true,
+   "sold": 6,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
+   "stale": false,
    "tiny": false,
    "claimType": "misi",
    "claimWhy": "Deskripsi menyebut misi/stage/kumpulkan"
@@ -263992,7 +264272,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 4715,
+   "remaining": 4703,
    "collectibleItemId": "2565b7aa-664d-4ab4-b870-3b6dcffa75f9",
    "universeIds": [
     7554119808
@@ -264015,8 +264295,8 @@
    "lastSeen": "2026-11-30T20:00:58.016Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/92324113631341",
-   "sold": 285,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 297,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -264646,7 +264926,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-7b03d205bfe8b90dd26270a22503cedb/420/420/Hat/Png/noFilter",
    "createdAt": "2026-09-12T07:43:01.656Z",
    "firstSeen": "2026-12-04T10:53:00.490Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/140308361491339",
    "sold": 0,
@@ -264932,7 +265212,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 8122,
+   "remaining": 8120,
    "collectibleItemId": "3d6f0b06-9332-4dbe-ae2c-62afc183c5c7",
    "universeIds": [
     7554119808
@@ -264955,11 +265235,11 @@
    "lastSeen": "2026-11-19T22:21:25.831Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/72868967098686",
-   "sold": 1878,
+   "sold": 1880,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "official": false
   },
@@ -264973,7 +265253,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 9035,
+   "remaining": 9034,
    "collectibleItemId": "17c6d3b7-debd-4cc0-9961-b3b91ff5d84b",
    "universeIds": [
     7554119808
@@ -264996,8 +265276,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/90709638617645",
-   "sold": 965,
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "sold": 966,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -266454,7 +266734,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 9625,
+   "remaining": 9613,
    "collectibleItemId": "e55ece30-aa3b-4d57-8cb1-0f0de436d9d4",
    "universeIds": [
     7554119808
@@ -266477,8 +266757,8 @@
    "lastSeen": "2026-11-30T20:00:58.016Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/93659612139689",
-   "sold": 375,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 387,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -266494,7 +266774,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 9639,
+   "remaining": 9622,
    "collectibleItemId": "c38f6fbd-f890-4031-aa09-a05868455c1c",
    "universeIds": [
     7554119808
@@ -266517,8 +266797,8 @@
    "lastSeen": "2026-11-30T20:00:58.016Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/138654390626134",
-   "sold": 361,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 378,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -266534,7 +266814,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 9701,
+   "remaining": 9684,
    "collectibleItemId": "056d5e12-6425-488f-97cf-3ca0f6529ffb",
    "universeIds": [
     7554119808
@@ -266557,8 +266837,8 @@
    "lastSeen": "2026-11-30T20:00:58.016Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/98907297918628",
-   "sold": 299,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 316,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -267124,7 +267404,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4569,
+   "remaining": 4559,
    "collectibleItemId": "49aa7321-55e0-465c-9445-ab2c0fabc5ae",
    "universeIds": [
     7554119808
@@ -267147,11 +267427,11 @@
    "lastSeen": "2026-11-17T03:11:35.518Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/105361756106492",
-   "sold": 431,
+   "sold": 441,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -267242,7 +267522,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4742,
+   "remaining": 4741,
    "collectibleItemId": "c153ad86-234b-4fbd-8e4e-c1d4137d65ae",
    "universeIds": [
     7554119808
@@ -267265,11 +267545,11 @@
    "lastSeen": "2026-11-17T03:11:35.518Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/102889139934869",
-   "sold": 258,
+   "sold": 259,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -267640,7 +267920,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 9030,
+   "remaining": 9026,
    "collectibleItemId": "ad272f87-6ea4-4729-bca5-14e41af1fa8a",
    "universeIds": [
     7554119808
@@ -267663,11 +267943,11 @@
    "lastSeen": "2026-11-19T22:21:25.831Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/90450855992740",
-   "sold": 970,
+   "sold": 974,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "official": false
   },
@@ -267989,7 +268269,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 10000,
-   "remaining": 9577,
+   "remaining": 9575,
    "collectibleItemId": "2225e0ae-921c-4827-adde-0e55a5dc11bc",
    "universeIds": [
     7554119808
@@ -268012,11 +268292,11 @@
    "lastSeen": "2026-11-19T22:21:25.831Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/136295112267863",
-   "sold": 423,
+   "sold": 425,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "official": false
   },
@@ -268267,7 +268547,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4698,
+   "remaining": 4697,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -268287,14 +268567,14 @@
    "url": "https://www.roblox.com/catalog/126205057694443",
    "description": "Unlock in: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "7f1b32c2-13f8-486d-8fbd-1042a1433de5",
-   "sold": 302,
+   "sold": 303,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -268458,7 +268738,7 @@
    "limited": true,
    "official": false,
    "total": 5000,
-   "remaining": 3662,
+   "remaining": 3655,
    "collectibleItemId": "bb382b02-9470-42da-a8fd-1f7ed1514c00",
    "universeIds": [
     7554119808
@@ -268481,8 +268761,8 @@
    "lastSeen": "2026-11-28T18:02:41.826Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/88219134916184",
-   "sold": 1338,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 1345,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -268497,7 +268777,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4532,
+   "remaining": 4530,
    "perUser": 1,
    "offSaleDeadline": null,
    "where": "game",
@@ -268517,14 +268797,14 @@
    "url": "https://www.roblox.com/catalog/86734722362969",
    "description": "Unlock in My Avatar: https://www.roblox.com/games/75387700043737",
    "collectibleItemId": "520ac445-0899-45e5-bcd9-ff0534c8aaf7",
-   "sold": 468,
+   "sold": 470,
    "universeIds": [
     7554119808
    ],
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T16:43:28.657Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false
   },
   {
@@ -268576,7 +268856,7 @@
    "creatorVerified": true,
    "limited": true,
    "total": 5000,
-   "remaining": 4817,
+   "remaining": 4816,
    "collectibleItemId": "5f43fad2-915b-4e34-baef-6de91f64ac0d",
    "universeIds": [
     7554119808
@@ -268599,11 +268879,11 @@
    "lastSeen": "2026-11-19T22:21:25.831Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/74223842016116",
-   "sold": 183,
+   "sold": 184,
    "tiny": false,
    "claimType": "beli",
    "claimWhy": "Game toko/katalog avatar",
-   "stockChangedAt": "2026-12-04T15:44:53.824Z",
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "official": false
   },
@@ -268617,7 +268897,7 @@
    "limited": true,
    "official": false,
    "total": 10000,
-   "remaining": 1908,
+   "remaining": 1899,
    "collectibleItemId": "323806eb-d140-4ecf-91ca-8530aab4a1c9",
    "universeIds": [
     7554119808
@@ -268640,8 +268920,8 @@
    "lastSeen": "2026-11-21T23:23:37.694Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/121283853050591",
-   "sold": 8092,
-   "stockChangedAt": "2026-12-04T17:45:28.570Z",
+   "sold": 8101,
+   "stockChangedAt": "2026-12-04T18:45:56.559Z",
    "stale": false,
    "tiny": false,
    "claimType": "beli",
@@ -268757,7 +269037,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-f92e5ca0732a37e3bbfee3c9f68e275a/420/420/Hat/Png/noFilter",
    "createdAt": "2025-07-02T16:31:48.373Z",
    "firstSeen": "2026-12-04T11:56:30.127Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/102415250707569",
    "sold": 0,
@@ -268797,7 +269077,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-6088faceca2d217315faad50b0054232/420/420/TshirtAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:47:51.287Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/135140990251255",
    "sold": 0,
@@ -268837,7 +269117,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-ced4e513210d146e97988e3fb7d97481/420/420/NeckAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:46:31.933Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/107016726530712",
    "sold": 0,
@@ -268877,7 +269157,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e6d317415a24ad4f186641927e6c55da/420/420/Hat/Png/noFilter",
    "createdAt": "2025-06-26T15:46:08.467Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/73806172412277",
    "sold": 0,
@@ -268917,7 +269197,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-1ea198a1d0b71c73c5381559a84ff308/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:45:35.07Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/71409823493730",
    "sold": 0,
@@ -268957,7 +269237,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-dd8c2134dd530a010875f336323e7608/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:45:11.063Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/106228206889859",
    "sold": 0,
@@ -268997,7 +269277,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-b9caac848aff82ee4e73fdf23b308523/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:44:23.58Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/115223868209681",
    "sold": 0,
@@ -269037,7 +269317,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-155e5d25f955cac67176014bd8743292/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:43:52.073Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/117627132830661",
    "sold": 0,
@@ -269077,7 +269357,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-8c13555f39d8149a4cf0b3a83429dfd8/420/420/FaceAccessory/Png/noFilter",
    "createdAt": "2025-06-26T15:39:40.88Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/99390776933762",
    "sold": 0,
@@ -269197,7 +269477,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-6b7576fb65f70459475151feccdd6a2a/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2025-04-08T17:27:00.007Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/100061531345826",
    "sold": 0,
@@ -269325,7 +269605,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-516937cadbc36d209eb339d07e9111d5/420/420/BackAccessory/Png/noFilter",
    "createdAt": "2024-12-18T00:01:30.59Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/98752422639730",
    "sold": 0,
@@ -269365,7 +269645,7 @@
    "image": "https://tr.rbxcdn.com/180DAY-e8c784f7c11851ac2d8398f3b97c947e/420/420/Hat/Png/noFilter",
    "createdAt": "2024-12-18T00:00:31.317Z",
    "firstSeen": "2026-11-19T21:27:51.509Z",
-   "lastSeen": "2026-12-04T17:45:28.570Z",
+   "lastSeen": "2026-12-04T18:45:56.559Z",
    "available": true,
    "url": "https://www.roblox.com/catalog/114702108643191",
    "sold": 0,
@@ -269429,7 +269709,7 @@
    "placeId": 112082679,
    "playing": 0,
    "description": "personal use",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "383310974": {
    "name": "[DAY 3 🎁] Adopt Me!",
@@ -269448,9 +269728,9 @@
   "1053132402": {
    "name": "Obby Creator",
    "placeId": 2913303231,
-   "playing": 1662,
+   "playing": 1384,
    "description": "🔨 Make an obby, showcase or cart ride!\n👬 Build alone or with friends!\n👍 Earn Likes to climb the leaderboards!\n🎮 Play millions of user-created obbies!\n\nMade by mario118118. Thanks for playing!\n\n👍 If you enjoy Obby Creator, don't forget to Like the game. It really helps! 👍",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "2329270363": {
    "name": "✨Impossible Obby✨",
@@ -270089,13 +270369,6 @@
    "description": "🧇 Welcome to Waffle's UGC Temple! 🧇\n\n✅ Purchase your favorite items from WaffleTrades while exploring the grand Waffle Temple! ✅\n\n👍 Like the game for weekly free UGC limiteds! 👍",
    "fetchedAt": "2026-12-04T14:41:48.294Z"
   },
-  "9749754311": {
-   "name": "[🎄] SARANG DOSA",
-   "placeId": 106963225168029,
-   "playing": 431,
-   "description": "Welcome to SARANG DOSA. Hangout with friends, enjoy music, explore the neon city and socialize.\n\nNOTED :\n- ADMIN TIDAK PERNAH KICK PLAYER~ JIKA KELUAR SENDIRI ITU DARI SERVER LAMA YA.",
-   "fetchedAt": "2026-12-04T14:41:50.045Z"
-  },
   "9657405780": {
    "name": "Halloween Showcase 2026",
    "placeId": 112094764493528,
@@ -270325,7 +270598,7 @@
    "placeId": 128335190561330,
    "playing": 0,
    "description": "",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10774342031": {
    "name": "[EVENT UGC] KAUMPAPA ",
@@ -270388,7 +270661,7 @@
    "placeId": 112539201234384,
    "playing": 0,
    "description": "Can you get to the end of the line and get the UGC SANTA HAT? ☃️\n\nJoin the group below for in-game rewards! 🤩\nhttps://www.roblox.com/communities/35474139/rran3D#!/about\n\n⏰ Wait in-line and reach the end!\n🤑 Earn Wins By Playing\n🎄 Claim SANTA hat\n\nHow To Get santa HAT:\n-Reach the end to earn Wins\n-Use those Wins To Claim the UGC",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10769044992": {
    "name": "Idle for FREE UGC 🎁",
@@ -270414,30 +270687,30 @@
   "6235562577": {
    "name": "Hex Mall - UGC Store",
    "placeId": 18394280972,
-   "playing": 0,
+   "playing": 3,
    "description": "Welcome to Hex Mall UGC Store.\n\nDiscover virtual clothing, accessories, hairstyles and collectibles from brands including Moschino, Irregular Choice, Arctic Fox, Toxic Waste, Crazy Color and Pet Liger.\n\n🛍️ Shop your favourite brands and find your next look.\n💇 Give your avatar a fresh style.\n✨ Show off your outfit on the runway.\n🎮 Explore, play and hang out with friends.\n\n🏆 JUST LAUNCHED: THE HEX SPORTS MALL!\n\nSport meets style in our brand-new sports mall! Discover rugby, cricket, motorsport, golf and table tennis clothing and accessories, find your match-day look and wear your colours with pride.\n\n🏉 Explore sports stores and discover team-inspired avatar gear.\n👕 Build your outfit and show your support.\n🙌 Bring your friends and get in on the action!\n\n👍 Like and favourite hex, and turn on notifications for new drops and updates!\n\nTags: UGC, Fashion, Beauty, Shopping Mall, Clothing, Hair, Accessories, Sports, Rugby, Cricket, Table Tennis, Games, Runway",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10472702403": {
    "name": "Food Heroes by Banco Alimentare®",
    "placeId": 105946460830851,
-   "playing": 24,
+   "playing": 26,
    "description": "Il gioco ufficiale di Banco Alimentare® su Roblox! \nBanco Alimentare® dal 1989 recupera cibo, salvandolo dallo spreco, e lo dona alle organizzazioni che ogni giorno aiutano persone e famiglie in difficoltà in Italia. \n \nEntra nel gioco, esplora il mondo di Banco Alimentare e mettiti alla prova! \nScopri, divertendoti, quanto sia importante non sprecare cibo e aiutare chi non ne ha a sufficienza. \n \n#BancoAlimentare #Condivisione #Valore #Cibo",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10350897623": {
    "name": "Toritoland",
    "placeId": 138101744561060,
-   "playing": 9,
+   "playing": 11,
    "description": "Hello, hello! Welcome to Toritolandia! 💙\nThis is just the beginning! Work, earn, grow, and build your city alongside Torito. Get your car, your house, your pet, your businesses… and everything that comes next!\n \nAnd as in every adventure, things can happen, so have your TORIESCURO ready. Torito will let you know when something is approaching so you can continue playing peacefully.\n \n🚗 Get your car and upgrade it.\n🍗 Open your businesses and grow them.\n🐶 Adopt and care for your pet.\n🛡️ Activate your shield.\n💸 Take advantage of days when they pay more.\n👕 Unlock exclusive and limited UGC items.\n \nNow we go for gold!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10774092673": {
    "name": "meme's terrible island (Free UGC)",
    "placeId": 128831547169401,
    "playing": 0,
    "description": "in this game you like do stuff for ugc\n\n(This game is pretty much all free models and free assets and Special thanks to SKATER STUDIOS for the fishing system)",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "9742094013": {
    "name": "Egg Hunt 2026: The Grand Eggspress",
@@ -270470,9 +270743,9 @@
   "10052826628": {
    "name": "[EVENT UGC] Nusa Rhythm",
    "placeId": 124387234347210,
-   "playing": 0,
+   "playing": 1,
    "description": "Nusa Rhythm - Tempat Nongkrong Seru di Roblox dengan Vibe DJ Party\n\nLagi cari map Roblox yang seru buat nongkrong sambil dengerin musik? Nusa Rhythm bisa jadi pilihan yang pas. Map ini menghadirkan suasana DJ Party yang ramai, seru, dan cocok buat kamu yang ingin santai bareng player lain.\n\nDi Nusa Rhythm, kamu bisa ngobrol dengan pemain lain, kenalan, cari teman baru, sampai menambah relasi dalam suasana yang menyenangkan. Bukan cuma sekadar main, tapi juga jadi tempat kumpul virtual dengan vibe yang beda dari map Roblox biasa.\n\nDengan musik seru, suasana party, dan komunitas yang aktif, setiap momen di Nusa Rhythm terasa lebih hidup. Cocok dimainkan saat waktu santai, malam hari, atau ketika ingin cari hiburan yang ringan dan menyenangkan.\n\nKenapa Harus Coba Nusa Rhythm?\n\n* Suasana DJ Party yang unik dan seru\n* Bisa ngobrol dan kenalan dengan player lain\n* Cocok untuk cari teman baru dan menambah relasi\n* Musik seru yang bikin suasana makin hidup\n* Tempat nongkrong virtual",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10767760661": {
    "name": "🛍️ Avatar Designer",
@@ -270486,7 +270759,7 @@
    "placeId": 77066101785355,
    "playing": 0,
    "description": "",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10764494116": {
    "name": "[🌲] Bike For UGC",
@@ -270499,8 +270772,8 @@
    "name": "RURINGA11W2 BATTLEGROUNDS",
    "placeId": 77399228578335,
    "playing": 0,
-   "description": "beta version",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "description": "",
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10017984002": {
    "name": "Dapper Drops UGC♦️ ",
@@ -270526,9 +270799,9 @@
   "7238210876": {
    "name": "Find The Oranges (131)",
    "placeId": 119623628553376,
-   "playing": 19,
+   "playing": 14,
    "description": "🍊This is a game about collecting oranges.🍊\n\n🍊Collect Oranges!\n😡Try to collect Hard Oranges!\n📗Collect full index of Oranges!\n❓Secrets are waiting for you..\n\n❗Inspired by Find The Chomiks and little bit by Find The Alalals\n\n// Owner - @4weyn\n// Co-Owner - @Ollieprobably",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10771938158": {
    "name": "[🍂] Break and Steal A Kitty Egg",
@@ -270568,23 +270841,23 @@
   "10779959913": {
    "name": "🛍️ Avatar Shop",
    "placeId": 122932315185693,
-   "playing": 35,
+   "playing": 42,
    "description": "🛍️ Welcome to Avatar Shop! Try on anything from the Roblox catalog, Create Avatar Outfits, and explore a range of community outfits 💖\n\n✨ Every Robux purchase earns you Points\n🛒 Spend Points for FREE accessories in the Points Store\n✅ All purchases made in-game go straight to your Roblox inventory, so you can wear them in every game\n\n🔔 New free UGC drops are on the way. Like and favorite the game so you don't miss them!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10779974710": {
    "name": "Domino Regalia Claim",
    "placeId": 118351742663994,
    "playing": 0,
    "description": "Youll Have too play like a 10min gameplay its just a thank you too everyone that played and going over all the memeorys to live events etc thanks for everything guys!!",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10766025872": {
    "name": "NAMD Community AFK for UGC",
    "placeId": 122313975671002,
-   "playing": 85,
+   "playing": 88,
    "description": "🎁 Welcome to NAMD Community AFK for UGC 🎁\n\n✨ Earn coins, unlock rewards, and collect amazing limited accessories!\n\nNews Code\n50 Likes\n100 Likes\n250 Likes\n500 Likes\nThanks for all\n\nLimited time\nHappy Halloween\n\n💰 HOW DOES IT WORK?\n\n🕒 Earn AFK Coins: Stay in the game and automatically earn coins over time!\n\n🎁 FREE GIFTS: Claim extra coins from gifts that become available every few minutes!\n\n🎀 Limited Accessories: Use your coins to get exclusive accessories with limited quantities. Don't miss out!\n\n⚡ X2 Coins Gamepass: Double the coins you automatically earn every second!\n\n⚠️ IMPORTANT: The X2 multiplier ONLY applies to coins earned over time. It does NOT apply to gift rewards.\n\n🛠️ GAME IN DEVELOPMENT\n\n🚧 This experience is still under development, so you may encounter bugs or errors.\n\n💬 If you find any issues, please report them in our community comments!\n\n💖 Thank you for playing and supporting our game!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10436698285": {
    "name": "[EVENT UGC] NITE PARTY",
@@ -270598,28 +270871,28 @@
    "placeId": 74467912613753,
    "playing": 0,
    "description": "⚠IMPORTANT: Check if the UGC is still in stock before buying!\nGamepass give access to claim limited item ONLY while copies are in stock. No refunds if solds out",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10779904611": {
    "name": "Obby For Free Outfits 🎁",
    "placeId": 131006573334353,
-   "playing": 106,
+   "playing": 60,
    "description": "🌟 Welcome to Obby For Free Outfits\n\nPlay the fun obby, stay AFK to earn points and claim these FREE Outfits items! \nhttps://www.roblox.com/communities/1022252197/Outfits-Creations#!/about\n\n⚠️ Those Who Do Not Like The Game, Cannot Get Items!\n\n💰 HOW TO EARN POINTS\n\t•\t🕓 Earn points over time\n\t•\t✅ Checkpoint = 100 points\n\n💾 SAVE SYSTEM\n\t•\t🔒 Your points are saved automatically\n\t•\t🌟 You never lose your progress\n        •       🕓 AFK or Play\n\n🔥 EXCLUSIVE UGC DROPS\nThese items won't be around forever – get them now and show them off and show them off across the platform!\n\nThis experience follows all Roblox Community Standards. All outfits, accessories, and avatars obtained or purchased within this game are intended solely for in-game use. Any items purchased within this game are for in-game use only and may not be used, transferred, redeemed, or represented outside of the game.",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10779913686": {
    "name": "Everdrop",
    "placeId": 130917741197015,
    "playing": 0,
    "description": "Something is dropping.\n\nWelcome to Everdrop — a new experience where you can complete challenges and earn free limited avatar accessories.\n\nWe're currently preparing for our first release.\n\nFavorite the game and join the Everdrop community to stay updated!\n\nNo accessories can be claimed until the official drop opens.",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "6759945246": {
    "name": "Medal Hub",
    "placeId": 97365084040300,
-   "playing": 21,
+   "playing": 16,
    "description": "Play. Clip. Watch. Redeem.\n\n🌀 Play limited-time events from your favorite games!\n🎥 Watch popular clips from Medal!\n🛍️ Claim exclusive UGC Items!\n🏆 Earn even more prizes!\n\nCopyright © 2024 Medal TV",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10513394644": {
    "name": "Dreamy Outfit Catalog",
@@ -270633,14 +270906,14 @@
    "placeId": 17582525961,
    "playing": 0,
    "description": "Collect my badges",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "7463306473": {
    "name": "Avatar Catalog [BETA]",
    "placeId": 91718202532951,
-   "playing": 109,
+   "playing": 42,
    "description": "Tycoon Company's Catalog Store! \n\nEarn points by shopping!\nTry on different accessories, clothing, bundles, animations, backgrounds and more!\nItems purchased in-game will be added to your inventory!\n\nJoin our group here:\nhttps://www.roblox.com/communities/15059189/Tycoon-Company#!/about\n\nDisclaimer: Game is in beta, bugs are expected. Please note at anytime features can be discontinued or paused for an extended amount of time while we continue developing.",
-   "fetchedAt": "2026-12-04T11:57:34.264Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10765690106": {
    "name": "🫧 Puff Out! [BETA]",
@@ -270664,46 +270937,46 @@
    "fetchedAt": "2026-12-04T16:44:35.609Z"
   },
   "5720553711": {
-   "name": "NewSmith 🏡 RP",
+   "name": "NewSmith 🏡 RP [Game! 🎮]",
    "placeId": 16625391970,
-   "playing": 7201,
+   "playing": 8510,
    "description": "Welcome to NewSmith 🏡 RP!\n\nThis is a more authentic world. We live in this small town with friends and family.👪\n\nThank you for playing!\nJoin our group ⭐ and Like the game 👍 to get a Toy Car!\nWe will have more interesting updates!\n\n👶 Play with your  family！\n🐱 Play with your  pet！\n👔 Playing various professions in the small town!\n🏠 Build your dream home!\n🚗 Drive a car to go camping!\n📱 Use your phone to stay in touch with friends!\n🛍 Go shopping with friends!\n🏖️ Leave your mark on the beach!\n👋 Are you ready to embark on the journey of NewSmith?",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "6937137675": {
    "name": "Calla City 🏡 RP",
    "placeId": 73101851322368,
-   "playing": 1669,
+   "playing": 2447,
    "description": "Welcome to Calla City 🏡 RP!❤️\n\nThis is a city made with reference to the real world, where we can live with friends or family.👪\n\n🏠️ Build your house and live with friends\n👗 Create your exclusive and exquisite image\n🚗 Create your car and go shopping together\n👔 Play a role in your favorite profession\n📱 Play with friends on your phone\n🛍 Go shopping with friends\n\nJoin our group ⭐  and Like the game 👍  to get Classic sports car!\nWe will create more content for everyone to play. Thank you for your support!\n\nWe will have more interesting updates!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10774456979": {
-   "name": "[🎁 FREE UGC] Moshy",
+   "name": "Moshy",
    "placeId": 87902102159420,
-   "playing": 12,
+   "playing": 18,
    "description": "🎁 FREE UGC! Complete the missions to claim a limited Christmas hat and backpack (only 50 and 30 copies)!\n\n🏁 Get ready for CHAOS! Race against up to 15 players on crazy obstacle courses: dodge traps, grab your rivals, push them off the track and use wild abilities to reach the finish first.\n\n🏆 Win races, earn crowns and rank up\n🎨 60+ skins: brainrots, memes, hats and trails\n🥚 Open eggs and spin the prize wheel\n🎮 Extra modes: walls & lightning, bomb, crown, tag and more\n🎁 Daily rewards, missions and gifts for your friends\n\n🔑 CODE: Release → free Galaxy skin + coins!\n\n🇪🇸 ¡UGC GRATIS con misiones! Carreras caóticas de hasta 15 jugadores: empuja, agarra y llega primero a la meta. Código: Release\n\nCan you make it to the finish line? 💥",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "9673064396": {
    "name": "[Club 🎶] Young Stunna District",
    "placeId": 81419750922892,
-   "playing": 374,
+   "playing": 330,
    "description": "🎧 WELCOME TO THE ULTIMATE CLUB EXPERIENCE! 🎉\n\nStep into a world of neon lights, booming bass, and nonstop vibes!\nDance with friends, meet new people, flex your style, and party all night in the hottest club on Roblox!\n\nWhether you're here to chill, dance, or become the life of the party — this club is the place to be.\n\n🚨 Invite your friends. Turn up the volume. Let’s party! 🚨",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10767056884": {
    "name": "Roll To Earn UGC",
    "placeId": 103922585645445,
-   "playing": 30,
+   "playing": 23,
    "description": "Welcome... Roll To Earn UGC! 🎲\n\nFREE to PLAY - F2P\n\n[How to Get UGC Items]\n🎲 Roll the Dice to Claim a Free UGC Limited \n💤 AFK for UGC Coins and Buy a Free UGC Limited \n💰 All UGC Items are Limited and can be resold on the Marketplace! \n🍀 FREE EXTRA LUCK 🍀\n👍 Like the Game +25% Luck 🍀\n👍 join the group https://www.roblox.com/share/g/1052554407 +25% Luck 🍀\n👍 Follow the owner https://www.roblox.com/share?code=d3dc1a24ecbdd748b7df3db06ab5e311&type=Profile +25% Luck 🍀\n lots more to come!\n\nThanks for playing! ❤️",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10779483404": {
    "name": "Kizy's Accessories coming soon",
    "placeId": 94523725056952,
    "playing": 0,
    "description": "Limited FREE accessories made possible by Tripo AI 3D",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "8071674939": {
    "name": "🎄Jump for UGC",
@@ -270743,9 +271016,9 @@
   "10778687488": {
    "name": "[FREE UGC] Mandarin Factory",
    "placeId": 135731489235051,
-   "playing": 116,
+   "playing": 110,
    "description": "🍊 Only a few hours left until New Year's, and a mountain of mandarins has grown at the factory! Help the Purple Santa clear them all away!\n\n🍊 Click on the mandarins and peel them\n🎒 Carry cleaned mandarins to the collection point and exchange them for slices\n🛠️ Buy tools: from gloves to a leather gun and a diamond cleaner\n🏭 Set up conveyor belts that clean and sell mandarins for you\n🚪 Open new workshops\n🔄 Clear the entire mountain and be reborn: receive a permanent speed bonus, a star next to your name, and raffle tickets\n🏆 Climb the leaderboard\n\n🎁 GIVEAWAY: Every week we give away exclusive UGC items! You can get giveaway tickets by reincarnating, logging in daily, and completing secret missions.\n\n🤖 Talk to Santa Claus: he knows how to become the fastest cleaner in the factory!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "4960950398": {
    "name": "Ice Fishing Simulator 🐟",
@@ -270766,14 +271039,14 @@
    "placeId": 16721329552,
    "playing": 0,
    "description": "Buy my UGC from this game because i can get 70% instead of 30%, if you want more UGCs buy them from here please and thank you.",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10773824385": {
    "name": "[FREE UGC] Football World⚽",
    "placeId": 123440556936740,
-   "playing": 3,
+   "playing": 4,
    "description": "⚽ Welcome to a major update of the Football World!\nNew mode <+1: Through the history of Russian football>\n\n🎮 HOW TO PLAY:\n🏛️ Find the Football Museum and immerse yourself in the atmosphere of a football celebration!\n🏆 Earn <Trophies> and increase your speed\n👟 Unlock new boots to speed up your progression\n💡 Complete 5 unique obstacle courses and enrich the museum with artifacts from different eras\n🎁 Play the game, earn experience, unlock the entire rewards feed to get UGC!\n\n👍 Like and add the game to your favorites ⭐ to support us and stay updated on new seasons, events, and UGC!",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "5620600327": {
    "name": "Turbozaurs [NEW FREE UGC]",
@@ -270841,9 +271114,9 @@
   "10778786851": {
    "name": "[ FREE UGC ] SMB PARTY",
    "placeId": 77104293588461,
-   "playing": 22,
+   "playing": 30,
    "description": "WELCOME TO SMB\n\nSelamat datang di SUMMARECON MIDNIGHT CLUB - Dimana malam adalah sebuah tempat hening dan sunyi\n\nTempat untuk bersantai , Besosialisasi , Bertemu teman baru , dan menikmati alunan musik dengan suasana yang indah \nRamah mobile frendly map tidak berat\n\nR&B - POP - DJ - BKB\n24 JAM\nSISTEM AFK 24/7\nFREE TITLE 4 TUMPUK",
-   "fetchedAt": "2026-12-04T11:57:34.263Z"
+   "fetchedAt": "2026-12-04T18:47:02.499Z"
   },
   "10775627081": {
    "name": "[Beta Test] First Tide | Reach Level 1000",
@@ -270927,13 +271200,6 @@
    "placeId": 14236123211,
    "playing": 211,
    "description": "👊Welcome to punch simulator!\n\n🏋️TRAIN and get stronger\n✨PUNCH others to win\n🐶HATCH pets and find HUGEs and secrets\n👊CRAFT and upgrade equipment to hit harder\n⭐COLLECT and discover 40+ gloves!\n🌎 EXPLORE new worlds!\n\nFight enemies and click fast to gain damage in this Punch Simulator which combines clicker, simulator, and collect pet features!\nExplore the world and create your own Adventure while you get stronger!\n\nMember of the MML Game Network.\n\nPremium players get +20% gems +10% luck!\n\n👍 CODE AT 10000 LIKES!  ❤️❤️",
-   "fetchedAt": "2026-12-04T17:46:35.134Z"
-  },
-  "4715531191": {
-   "name": "[FREE UGC] Korblox and Headless",
-   "placeId": 13571063077,
-   "playing": 8,
-   "description": "If you're enjoying the game, don't forget to hit the Like button and add it to your Favorites! 👍\n\n⛔ ━ NOTICE\nThis game does not violate any Roblox rules or Terms of Service.\nWe do not engage in scams, nor do we give away free Robux, Korblox, or Headless items.\n\n❗❗ Korblox and Headless are available only for trying on your in-game avatar.\nThese items are for trial purposes only and are NOT being given away for free. ❗❗\n\n📢 UGC items available in the game have a limited number of copies. This means that, after a certain period or once all available copies have been claimed, it will no longer be possible to obtain the respective UGC item. \n\n✨ Tags (ignore): Korblox, Headless, Avatar Items, Robux, Gamepass, Free, Games, Parkour, Glass Bridge, Radio, Weapons, Donate, UGC, Exclusive ✨",
    "fetchedAt": "2026-12-04T17:46:35.134Z"
   }
  }
