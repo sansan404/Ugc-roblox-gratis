@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-17T20:14:58.241Z",
+ "updatedAt": "2026-12-22T16:12:06.329Z",
  "items": [
+  {
+   "key": "asset:136127030151292",
+   "id": 136127030151292,
+   "type": "asset",
+   "name": "Stained Glass Collage Hat",
+   "description": "A collection of memories preserved in glass. Time has only made their colors brighter.",
+   "createdAt": "2026-12-22T04:42:02.933Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/136127030151292",
+   "image": "https://tr.rbxcdn.com/180DAY-ea6e364ed0431ea8f0418abec5cda090/420/420/Hat/Png/noFilter"
+  },
   {
    "key": "asset:73933706902381",
    "id": 73933706902381,
@@ -63,7 +76,14 @@
    "createdAt": "2026-12-17T16:33:16.521Z",
    "placeIds": [],
    "gameGuess": "Steal a Brainrot",
-   "games": [],
+   "games": [
+    {
+     "name": "Steal a Brainrot",
+     "placeId": 109983668079237,
+     "universeId": 7709344486,
+     "playing": 101127
+    }
+   ],
    "url": "https://www.roblox.com/catalog/123747153721738",
    "image": "https://tr.rbxcdn.com/180DAY-aa47aa7a0ed5e29dbd6100c65cd81ba6/420/420/Hat/Png/noFilter"
   },
@@ -76,7 +96,14 @@
    "createdAt": "2026-12-17T16:28:48.663Z",
    "placeIds": [],
    "gameGuess": "SNIPER DUELS",
-   "games": [],
+   "games": [
+    {
+     "name": "[GIFTSPLOSION] SNIPER DUELS",
+     "placeId": 109397169461300,
+     "universeId": 7264587281,
+     "playing": 4240
+    }
+   ],
    "url": "https://www.roblox.com/catalog/140309553488774",
    "image": "https://tr.rbxcdn.com/180DAY-d7289416ae0ad73f9032446de74822e7/420/420/BackAccessory/Png/noFilter"
   },
@@ -168,7 +195,14 @@
    "createdAt": "2026-12-17T16:25:20.338Z",
    "placeIds": [],
    "gameGuess": "Pet Store Tycoon",
-   "games": [],
+   "games": [
+    {
+     "name": "Pet Store Tycoon",
+     "placeId": 118845698633260,
+     "universeId": 10282097014,
+     "playing": 2158
+    }
+   ],
    "url": "https://www.roblox.com/catalog/118737719379221",
    "image": "https://tr.rbxcdn.com/180DAY-2eb0891f378981c783935f233fc9c86b/420/420/Hat/Png/noFilter"
   },
@@ -227,7 +261,14 @@
    "createdAt": "2026-12-17T16:22:46.899Z",
    "placeIds": [],
    "gameGuess": "KPop Demon Hunters",
-   "games": [],
+   "games": [
+    {
+     "name": "[🎁] KPop Demon Hunters",
+     "placeId": 118806061296143,
+     "universeId": 9303771057,
+     "playing": 1074
+    }
+   ],
    "url": "https://www.roblox.com/catalog/72918824418063",
    "image": "https://tr.rbxcdn.com/180DAY-6621b4ca82f1758d67ba816207723e62/420/420/BackAccessory/Png/noFilter"
   },
@@ -306,7 +347,14 @@
    "createdAt": "2026-12-17T16:19:10.11Z",
    "placeIds": [],
    "gameGuess": "Dress to Impress",
-   "games": [],
+   "games": [
+    {
+     "name": "[ADVENT 🎁] Dress To Impress",
+     "placeId": 15101393044,
+     "universeId": 5203828273,
+     "playing": 78855
+    }
+   ],
    "url": "https://www.roblox.com/catalog/136671770502284",
    "image": "https://tr.rbxcdn.com/180DAY-8ab74a323d43ade8518a5d1db4074431/420/420/ShoulderAccessory/Png/noFilter"
   },
@@ -365,7 +413,14 @@
    "createdAt": "2026-12-17T16:16:44.511Z",
    "placeIds": [],
    "gameGuess": "Bubble Gum Simulator INFINITY",
-   "games": [],
+   "games": [
+    {
+     "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
+     "placeId": 85896571713843,
+     "universeId": 6504986360,
+     "playing": 8269
+    }
+   ],
    "url": "https://www.roblox.com/catalog/121353929981918",
    "image": "https://tr.rbxcdn.com/180DAY-effde454482f7e3cfa59a180e6f0f064/420/420/BackAccessory/Png/noFilter"
   },
@@ -419,7 +474,7 @@
    "key": "asset:95193681846480",
    "id": 95193681846480,
    "type": "asset",
-   "name": "Strawberry Hatchlings Shoulder Pet",
+   "name": "Snow Dog Shoulder Pal",
    "description": "A gift from Adopt Me! Collect this reward during Giftsplosion 2026.",
    "createdAt": "2026-12-17T16:13:33.644Z",
    "placeIds": [],
@@ -526,10 +581,10 @@
    "id": 98274162219743,
    "type": "asset",
    "name": "2027 New Year Royalty Crown",
-   "description": "Staying up ‘til midnight is now officially a crowning achievement. Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting Jan 4, 2027 at 12pm PST. Visit Amazon to learn more.",
+   "description": "Staying up ‘til midnight is now officially a crowning achievement. Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting 4-Jan 2027 at 12pm PST. Visit Amazon to learn more.",
    "createdAt": "2026-10-30T19:12:29.525Z",
    "placeIds": [],
-   "gameGuess": "Amazon starting Jan 4",
+   "gameGuess": "Amazon starting 4-Jan 2027 at 12pm PST",
    "games": [],
    "url": "https://www.roblox.com/catalog/98274162219743",
    "image": "https://tr.rbxcdn.com/180DAY-5e1c53c82ac68ab0eb8c1123e09ad91d/420/420/Hat/Png/noFilter"
@@ -539,10 +594,10 @@
    "id": 133475251347339,
    "type": "asset",
    "name": "2027 Midnight Hour Wings",
-   "description": "Time sure does fly, huh? Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting Jan 4, 2027 at 12pm PST. Visit Amazon to learn more.",
+   "description": "Time sure does fly, huh? Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting 4-Jan 2027 at 12pm PST. Visit Amazon to learn more.",
    "createdAt": "2026-10-30T18:20:21.156Z",
    "placeIds": [],
-   "gameGuess": "Amazon starting Jan 4",
+   "gameGuess": "Amazon starting 4-Jan 2027 at 12pm PST",
    "games": [],
    "url": "https://www.roblox.com/catalog/133475251347339",
    "image": "https://tr.rbxcdn.com/180DAY-5395ee424e0c2c5ab5609b5f2c9799fa/420/420/BackAccessory/Png/noFilter"
@@ -552,10 +607,10 @@
    "id": 117403530415373,
    "type": "asset",
    "name": "2027 Sparkler Headband",
-   "description": "Light up the new year. Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting Jan 4, 2027 at 12pm PST. Visit Amazon to learn more.",
+   "description": "Light up the new year. Get this limited-time exclusive item when you redeem a Robux Digital Gift Card Code from Amazon starting 4-Jan 2027 at 12pm PST. Visit Amazon to learn more.",
    "createdAt": "2026-10-30T17:01:04.91Z",
    "placeIds": [],
-   "gameGuess": "Amazon starting Jan 4",
+   "gameGuess": "Amazon starting 4-Jan 2027 at 12pm PST",
    "games": [],
    "url": "https://www.roblox.com/catalog/117403530415373",
    "image": "https://tr.rbxcdn.com/180DAY-8ee65a72b3715bf362b1c15e67ebad08/420/420/Hat/Png/noFilter"
@@ -611,32 +666,6 @@
    "games": [],
    "url": "https://www.roblox.com/catalog/89873435761021",
    "image": "https://tr.rbxcdn.com/180DAY-fc990dc8ff359068de70196928568101/420/420/BackAccessory/Png/noFilter"
-  },
-  {
-   "key": "asset:126884250250747",
-   "id": 126884250250747,
-   "type": "asset",
-   "name": "Duck-o-Lantern",
-   "description": "A duck in a jack-o'-lantern costume. Earn it through the Halloween quests in Duck Duck and Family Zone before Nov 8.",
-   "createdAt": "2026-10-05T21:23:04.936Z",
-   "placeIds": [],
-   "gameGuess": "Duck Duck",
-   "games": [
-    {
-     "name": "Duck Duck (Tag) 🦆",
-     "placeId": 135486323963203,
-     "universeId": 9825259729,
-     "playing": 75
-    },
-    {
-     "name": "Family Zone",
-     "placeId": 100862092707544,
-     "universeId": 10036955953,
-     "playing": 99
-    }
-   ],
-   "url": "https://www.roblox.com/catalog/126884250250747",
-   "image": "https://tr.rbxcdn.com/180DAY-baa04239534d61d7c0af44d2eefb8f10/420/420/Hat/Png/noFilter"
   }
  ],
  "gameCache": {
@@ -745,6 +774,43 @@
    "universeId": 383310974,
    "playing": 424747
   },
-  "Amazon starting Jan 4": null
+  "Amazon starting Jan 4": null,
+  "Steal a Brainrot": {
+   "name": "Steal a Brainrot",
+   "placeId": 109983668079237,
+   "universeId": 7709344486,
+   "playing": 101127
+  },
+  "SNIPER DUELS": {
+   "name": "[GIFTSPLOSION] SNIPER DUELS",
+   "placeId": 109397169461300,
+   "universeId": 7264587281,
+   "playing": 4240
+  },
+  "Pet Store Tycoon": {
+   "name": "Pet Store Tycoon",
+   "placeId": 118845698633260,
+   "universeId": 10282097014,
+   "playing": 2158
+  },
+  "KPop Demon Hunters": {
+   "name": "[🎁] KPop Demon Hunters",
+   "placeId": 118806061296143,
+   "universeId": 9303771057,
+   "playing": 1074
+  },
+  "Dress to Impress": {
+   "name": "[ADVENT 🎁] Dress To Impress",
+   "placeId": 15101393044,
+   "universeId": 5203828273,
+   "playing": 78855
+  },
+  "Bubble Gum Simulator INFINITY": {
+   "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
+   "placeId": 85896571713843,
+   "universeId": 6504986360,
+   "playing": 8269
+  },
+  "Amazon starting 4-Jan 2027 at 12pm PST": null
  }
 }
