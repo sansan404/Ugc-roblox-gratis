@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:12:06.329Z",
+ "updatedAt": "2026-12-24T15:10:31.877Z",
  "items": [
   {
    "key": "asset:136127030151292",
@@ -136,7 +136,14 @@
    "createdAt": "2026-12-17T16:27:42.125Z",
    "placeIds": [],
    "gameGuess": "RUNAWAYS",
-   "games": [],
+   "games": [
+    {
+     "name": "[🎁] RUNAWAYS [beta]",
+     "placeId": 118418618261207,
+     "universeId": 7585140258,
+     "playing": 4059
+    }
+   ],
    "url": "https://www.roblox.com/catalog/136501864003852",
    "image": "https://tr.rbxcdn.com/180DAY-8c49c7063ad18587043b9296f41ddc8d/420/420/ShoulderAccessory/Png/noFilter"
   },
@@ -215,7 +222,14 @@
    "createdAt": "2026-12-17T16:24:50.191Z",
    "placeIds": [],
    "gameGuess": "Pet Simulator 99",
-   "games": [],
+   "games": [
+    {
+     "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
+     "placeId": 8737899170,
+     "universeId": 3317771874,
+     "playing": 70665
+    }
+   ],
    "url": "https://www.roblox.com/catalog/131328947472671",
    "image": "https://tr.rbxcdn.com/180DAY-7c409e49c16008ae53d3f67427c2eeaf/420/420/ShoulderAccessory/Png/noFilter"
   },
@@ -314,7 +328,14 @@
    "createdAt": "2026-12-17T16:20:24.607Z",
    "placeIds": [],
    "gameGuess": "Huss Valley",
-   "games": [],
+   "games": [
+    {
+     "name": "Huss Valley [🦸‍♂️ vs Anime]",
+     "placeId": 107535308163741,
+     "universeId": 10764627709,
+     "playing": 35397
+    }
+   ],
    "url": "https://www.roblox.com/catalog/136656188170890",
    "image": "https://tr.rbxcdn.com/180DAY-892ab7981abbefe00f60705c15e67f9d/420/420/WaistAccessory/Png/noFilter"
   },
@@ -453,7 +474,14 @@
    "createdAt": "2026-12-17T16:15:01.879Z",
    "placeIds": [],
    "gameGuess": "Animal Hospital",
-   "games": [],
+   "games": [
+    {
+     "name": "[🎄] Animal Hospital (Anomaly) 🧪",
+     "placeId": 78515283254292,
+     "universeId": 10148749921,
+     "playing": 18676
+    }
+   ],
    "url": "https://www.roblox.com/catalog/82807982009448",
    "image": "https://tr.rbxcdn.com/180DAY-bc1369f7df2f5765b0398dada900bd18/420/420/ShoulderAccessory/Png/noFilter"
   },
@@ -811,6 +839,30 @@
    "universeId": 6504986360,
    "playing": 8269
   },
-  "Amazon starting 4-Jan 2027 at 12pm PST": null
+  "Amazon starting 4-Jan 2027 at 12pm PST": null,
+  "RUNAWAYS": {
+   "name": "[🎁] RUNAWAYS [beta]",
+   "placeId": 118418618261207,
+   "universeId": 7585140258,
+   "playing": 4059
+  },
+  "Pet Simulator 99": {
+   "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
+   "placeId": 8737899170,
+   "universeId": 3317771874,
+   "playing": 70665
+  },
+  "Huss Valley": {
+   "name": "Huss Valley [🦸‍♂️ vs Anime]",
+   "placeId": 107535308163741,
+   "universeId": 10764627709,
+   "playing": 35397
+  },
+  "Animal Hospital": {
+   "name": "[🎄] Animal Hospital (Anomaly) 🧪",
+   "placeId": 78515283254292,
+   "universeId": 10148749921,
+   "playing": 18676
+  }
  }
 }
